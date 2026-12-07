@@ -1,0 +1,36 @@
+PASS blank project has zero devices
+PASS empty state disables ping
+PASS placed X
+PASS placed G
+PASS placed Y
+PASS two actual cables
+PASS configured X 192.168.60.10
+PASS configured G 192.168.60.1
+PASS configured G 172.18.4.1
+PASS configured Y 172.18.4.20
+PASS custom wire IPv4 ping
+PASS actual packet capture opens
+PASS capture real configured IPs
+PASS export freeform config
+PASS services opened without preset
+PASS custom resolver selected
+PASS configured NAT router
+PASS custom NAT exchange
+PASS custom wireless station
+PASS home accessible
+PASS fabric accessible
+PASS tree accessible
+PASS wire accessible
+PASS analyzer accessible
+PASS tcp accessible
+PASS udp accessible
+PASS performance accessible
+PASS applications accessible
+PASS foundations accessible
+PASS architecture accessible
+PASS delete router and dependent links
+PASS undo restores links
+PASS mobile width
+PASS no runtime errors []
+PASS no external requests
+TOTAL 35

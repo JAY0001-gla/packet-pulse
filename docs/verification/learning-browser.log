@@ -1,0 +1,50 @@
+PASS Mission Control launch
+PASS All 40 missions
+PASS Six paths plus all
+PASS Path filter
+PASS Search
+PASS Bookmark filter
+PASS Bookmark stored
+PASS Guided experiment opened
+PASS Contextual hint
+PASS Wrong choice rejected
+PASS Wrong choice earns no credit
+PASS Calculated waveform passes
+PASS Successful experiment earns credit
+PASS Actual waveform visual
+PASS Incorrect knowledge check rejected
+PASS Knowledge check passed
+PASS First achievement
+PASS Record persisted via storage test bridge
+PASS Pending actual probe not passed
+PASS Fresh capture evidence
+PASS Inspect actual packet
+PASS Navigation preserves run
+PASS First failed probe is required
+PASS Next step requires new choice
+PASS Actual routed communication restored
+PASS Real TCP retransmission
+PASS Actual byte strip
+PASS Live zero window
+PASS Same-session byte recovery
+PASS DHCP stops before expiry
+PASS Actual BGP failover
+PASS Calculated AS path visual
+PASS MQTT real QoS2 evidence
+PASS Failure detected before diagnosis
+PASS Verified incident recovery
+PASS Actual fictional tracking prevented
+PASS Full laboratory navigation
+PASS Active mission return control
+PASS Return to active mission
+PASS Reset invalidates active experiment
+PASS Progress retained across resets
+PASS Fresh document restores serialized progress using storage bridge
+PASS Fresh document restores bookmark
+PASS Fresh document restores knowledge checks
+PASS Completed mission filter
+PASS Desktop width
+PASS Mobile width
+PASS No runtime exceptions []
+PASS No external requests
+TOTAL 49

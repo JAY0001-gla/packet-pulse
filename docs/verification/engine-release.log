@@ -1,0 +1,3574 @@
+TAP version 13
+# Subtest: HTTP exact headers and binary body
+ok 1 - HTTP exact headers and binary body
+  ---
+  duration_ms: 3.113229
+  type: 'test'
+  ...
+# Subtest: HTTP rejects truncated body
+ok 2 - HTTP rejects truncated body
+  ---
+  duration_ms: 0.581539
+  type: 'test'
+  ...
+# Subtest: H2 DATA stream interleaving and reassembly
+ok 3 - H2 DATA stream interleaving and reassembly
+  ---
+  duration_ms: 0.45445
+  type: 'test'
+  ...
+# Subtest: H2 rejects malformed frames
+ok 4 - H2 rejects malformed frames
+  ---
+  duration_ms: 0.252141
+  type: 'test'
+  ...
+# Subtest: HTTP via DNS and TCP 4
+ok 5 - HTTP via DNS and TCP 4
+  ---
+  duration_ms: 85.946878
+  type: 'test'
+  ...
+# Subtest: HTTP via DNS and TCP 6
+ok 6 - HTTP via DNS and TCP 6
+  ---
+  duration_ms: 31.590544
+  type: 'test'
+  ...
+# Subtest: Browser cache bypasses network and expires
+ok 7 - Browser cache bypasses network and expires
+  ---
+  duration_ms: 67.457204
+  type: 'test'
+  ...
+# Subtest: HTTP 404
+ok 8 - HTTP 404
+  ---
+  duration_ms: 23.866588
+  type: 'test'
+  ...
+# Subtest: HTTP 503
+ok 9 - HTTP 503
+  ---
+  duration_ms: 30.548246
+  type: 'test'
+  ...
+# Subtest: HEAD contains no body
+ok 10 - HEAD contains no body
+  ---
+  duration_ms: 26.158436
+  type: 'test'
+  ...
+# Subtest: NXDOMAIN prevents TCP creation
+ok 11 - NXDOMAIN prevents TCP creation
+  ---
+  duration_ms: 6.285998
+  type: 'test'
+  ...
+# Subtest: TLS modeled hello and certificate traverse TCP
+ok 12 - TLS modeled hello and certificate traverse TCP
+  ---
+  duration_ms: 55.7449
+  type: 'test'
+  ...
+# Subtest: Rejected certificate prevents HTTP request
+ok 13 - Rejected certificate prevents HTTP request
+  ---
+  duration_ms: 87.851354
+  type: 'test'
+  ...
+# Subtest: HTTP2 model carries three independently reconstructed resources
+ok 14 - HTTP2 model carries three independently reconstructed resources
+  ---
+  duration_ms: 29.191632
+  type: 'test'
+  ...
+# Subtest: QUIC model independent UDP stream delivery
+ok 15 - QUIC model independent UDP stream delivery
+  ---
+  duration_ms: 5.003566
+  type: 'test'
+  ...
+# Subtest: QUIC model retries affected streams after loss
+ok 16 - QUIC model retries affected streams after loss
+  ---
+  duration_ms: 14.618811
+  type: 'test'
+  ...
+# Subtest: QUIC retry limit under complete loss
+ok 17 - QUIC retry limit under complete loss
+  ---
+  duration_ms: 3.873073
+  type: 'test'
+  ...
+# Subtest: File transfer exact original bytes
+ok 18 - File transfer exact original bytes
+  ---
+  duration_ms: 100.126017
+  type: 'test'
+  ...
+# Subtest: Mail accepted only after transport
+ok 19 - Mail accepted only after transport
+  ---
+  duration_ms: 16.62128
+  type: 'test'
+  ...
+# Subtest: Messaging Unicode payload delivered
+ok 20 - Messaging Unicode payload delivered
+  ---
+  duration_ms: 33.907921
+  type: 'test'
+  ...
+# Subtest: Offline mail server does not accept mail
+ok 21 - Offline mail server does not accept mail
+  ---
+  duration_ms: 23.945657
+  type: 'test'
+  ...
+# Subtest: video consumes real UDP datagrams
+ok 22 - video consumes real UDP datagrams
+  ---
+  duration_ms: 92.350448
+  type: 'test'
+  ...
+# Subtest: voice consumes real UDP datagrams
+ok 23 - voice consumes real UDP datagrams
+  ---
+  duration_ms: 22.373368
+  type: 'test'
+  ...
+# Subtest: Slow media receiver causes overflow
+ok 24 - Slow media receiver causes overflow
+  ---
+  duration_ms: 201.782148
+  type: 'test'
+  ...
+# Subtest: Two applications coexist with original VLAN and UDP
+ok 25 - Two applications coexist with original VLAN and UDP
+  ---
+  duration_ms: 29.574949
+  type: 'test'
+  ...
+# Subtest: builder can add independent nodes and links
+ok 26 - builder can add independent nodes and links
+  ---
+  duration_ms: 61.532907
+  type: 'test'
+  ...
+# Subtest: invalid topology import is atomic
+ok 27 - invalid topology import is atomic
+  ---
+  duration_ms: 4.870245
+  type: 'test'
+  ...
+# Subtest: unsafe identifiers and duplicate MAC rejected
+ok 28 - unsafe identifiers and duplicate MAC rejected
+  ---
+  duration_ms: 1.335205
+  type: 'test'
+  ...
+# Subtest: host port capacity enforced
+ok 29 - host port capacity enforced
+  ---
+  duration_ms: 1.435547
+  type: 'test'
+  ...
+# Subtest: protected service anchors cannot be removed
+ok 30 - protected service anchors cannot be removed
+  ---
+  duration_ms: 1.359925
+  type: 'test'
+  ...
+# Subtest: undo redo and deletion remove associated ports
+ok 31 - undo redo and deletion remove associated ports
+  ---
+  duration_ms: 13.903477
+  type: 'test'
+  ...
+# Subtest: configuration roundtrip preserves custom routers and cables
+ok 32 - configuration roundtrip preserves custom routers and cables
+  ---
+  duration_ms: 17.149682
+  type: 'test'
+  ...
+# Subtest: cannot mutate topology during active traffic
+ok 33 - cannot mutate topology during active traffic
+  ---
+  duration_ms: 7.540528
+  type: 'test'
+  ...
+# Subtest: general router forwarding across arbitrary newly created links
+ok 34 - general router forwarding across arbitrary newly created links
+  ---
+  duration_ms: 24.370392
+  type: 'test'
+  ...
+# Subtest: custom routed link failure and recovery
+ok 35 - custom routed link failure and recovery
+  ---
+  duration_ms: 17.667563
+  type: 'test'
+  ...
+# Subtest: TCP on user created remote LAN reassembles exact bytes
+ok 36 - TCP on user created remote LAN reassembles exact bytes
+  ---
+  duration_ms: 58.310794
+  type: 'test'
+  ...
+# Subtest: UDP on user created remote LAN
+ok 37 - UDP on user created remote LAN
+  ---
+  duration_ms: 21.907925
+  type: 'test'
+  ...
+# Subtest: live host address edit changes actual packet addresses
+ok 38 - live host address edit changes actual packet addresses
+  ---
+  duration_ms: 19.570724
+  type: 'test'
+  ...
+# Subtest: unconnected host times out without crash
+ok 39 - unconnected host times out without crash
+  ---
+  duration_ms: 19.265359
+  type: 'test'
+  ...
+# Subtest: per-link random loss recorded in packet capture
+ok 40 - per-link random loss recorded in packet capture
+  ---
+  duration_ms: 3.240107
+  type: 'test'
+  ...
+# Subtest: per-link MTU rejects oversized IP packet
+ok 41 - per-link MTU rejects oversized IP packet
+  ---
+  duration_ms: 0.979034
+  type: 'test'
+  ...
+# Subtest: per-link serialization uses bit rate
+ok 42 - per-link serialization uses bit rate
+  ---
+  duration_ms: 5.548021
+  type: 'test'
+  ...
+# Subtest: per-link finite waiting queue
+ok 43 - per-link finite waiting queue
+  ---
+  duration_ms: 2.835645
+  type: 'test'
+  ...
+# Subtest: configuration validation rejects arbitrary new fields and invalid VLANs
+ok 44 - configuration validation rejects arbitrary new fields and invalid VLANs
+  ---
+  duration_ms: 14.733927
+  type: 'test'
+  ...
+# Subtest: IPv4 ARP resolves transport next hops and captures wire requests
+ok 45 - IPv4 ARP resolves transport next hops and captures wire requests
+  ---
+  duration_ms: 185.222975
+  type: 'test'
+  ...
+# Subtest: IPv6 NDP resolves real UDP datagrams
+ok 46 - IPv6 NDP resolves real UDP datagrams
+  ---
+  duration_ms: 14.818329
+  type: 'test'
+  ...
+# Subtest: neighbor resolution timeout does not release pending data
+ok 47 - neighbor resolution timeout does not release pending data
+  ---
+  duration_ms: 1.505363
+  type: 'test'
+  ...
+# Subtest: IPv4 fragmentation produces aligned actual fragments and UDP reassembly
+ok 48 - IPv4 fragmentation produces aligned actual fragments and UDP reassembly
+  ---
+  duration_ms: 9.654591
+  type: 'test'
+  ...
+# Subtest: IPv4 router fragments outgoing interface, then reassembles at host
+ok 49 - IPv4 router fragments outgoing interface, then reassembles at host
+  ---
+  duration_ms: 10.761447
+  type: 'test'
+  ...
+# Subtest: actual ICMP Time Exceeded traceroute IPv4
+ok 50 - actual ICMP Time Exceeded traceroute IPv4
+  ---
+  duration_ms: 10.997102
+  type: 'test'
+  ...
+# Subtest: actual ICMP Time Exceeded traceroute IPv6
+ok 51 - actual ICMP Time Exceeded traceroute IPv6
+  ---
+  duration_ms: 7.086431
+  type: 'test'
+  ...
+# Subtest: custom host can browse the DNS-resolved virtual website
+ok 52 - custom host can browse the DNS-resolved virtual website
+  ---
+  duration_ms: 26.799921
+  type: 'test'
+  ...
+# Subtest: custom host application file and media
+ok 53 - custom host application file and media
+  ---
+  duration_ms: 27.129273
+  type: 'test'
+  ...
+# Subtest: initial path-vector selection and alternate path
+ok 54 - initial path-vector selection and alternate path
+  ---
+  duration_ms: 29.125419
+  type: 'test'
+  ...
+# Subtest: prefix withdrawal converges to unreachable and restoration
+ok 55 - prefix withdrawal converges to unreachable and restoration
+  ---
+  duration_ms: 7.075134
+  type: 'test'
+  ...
+# Subtest: local preference overrides shorter propagation path
+ok 56 - local preference overrides shorter propagation path
+  ---
+  duration_ms: 1.841403
+  type: 'test'
+  ...
+# Subtest: MED selects alternate session with same neighboring AS
+ok 57 - MED selects alternate session with same neighboring AS
+  ---
+  duration_ms: 2.195178
+  type: 'test'
+  ...
+# Subtest: MED across different neighbors is not compared
+ok 58 - MED across different neighbors is not compared
+  ---
+  duration_ms: 0.252629
+  type: 'test'
+  ...
+# Subtest: loop rejection excludes local AS in received path
+ok 59 - loop rejection excludes local AS in received path
+  ---
+  duration_ms: 0.466712
+  type: 'test'
+  ...
+# Subtest: commercial export policy filters provider-learned peer announcements
+ok 60 - commercial export policy filters provider-learned peer announcements
+  ---
+  duration_ms: 0.597015
+  type: 'test'
+  ...
+# Subtest: ECMP surviving spine and leaf outage
+ok 61 - ECMP surviving spine and leaf outage
+  ---
+  duration_ms: 0.377863
+  type: 'test'
+  ...
+# Subtest: load balance round robin and service completion
+ok 62 - load balance round robin and service completion
+  ---
+  duration_ms: 4.274218
+  type: 'test'
+  ...
+# Subtest: least connections spreads initial requests
+ok 63 - least connections spreads initial requests
+  ---
+  duration_ms: 2.683362
+  type: 'test'
+  ...
+# Subtest: hash backend affinity
+ok 64 - hash backend affinity
+  ---
+  duration_ms: 0.871479
+  type: 'test'
+  ...
+# Subtest: finite queue drops oversized burst
+ok 65 - finite queue drops oversized burst
+  ---
+  duration_ms: 0.781325
+  type: 'test'
+  ...
+# Subtest: inflight request fails after selected spine shutdown
+ok 66 - inflight request fails after selected spine shutdown
+  ---
+  duration_ms: 2.07666
+  type: 'test'
+  ...
+# Subtest: cache miss then faster hit and expiry
+ok 67 - cache miss then faster hit and expiry
+  ---
+  duration_ms: 1.642053
+  type: 'test'
+  ...
+# Subtest: anycast withdrawal selects alternate edge
+ok 68 - anycast withdrawal selects alternate edge
+  ---
+  duration_ms: 1.024026
+  type: 'test'
+  ...
+# Subtest: bounded cache uses LRU eviction
+ok 69 - bounded cache uses LRU eviction
+  ---
+  duration_ms: 1.182546
+  type: 'test'
+  ...
+# Subtest: real packet integration and outage captured
+ok 70 - real packet integration and outage captured
+  ---
+  duration_ms: 14.281013
+  type: 'test'
+  ...
+# Subtest: detaching profile restores baseline and topology deletion detaches
+ok 71 - detaching profile restores baseline and topology deletion detaches
+  ---
+  duration_ms: 4.310065
+  type: 'test'
+  ...
+# Subtest: tagged IPv4 exact byte ranges and checksums
+ok 72 - tagged IPv4 exact byte ranges and checksums
+  ---
+  duration_ms: 4.115095
+  type: 'test'
+  ...
+# Subtest: untagged IPv6 and compressed addresses
+ok 73 - untagged IPv6 and compressed addresses
+  ---
+  duration_ms: 0.384728
+  type: 'test'
+  ...
+# Subtest: actual bytes covered once by dissection ranges
+ok 74 - actual bytes covered once by dissection ranges
+  ---
+  duration_ms: 2.317567
+  type: 'test'
+  ...
+# Subtest: CRC failure still inspectable but not trusted
+ok 75 - CRC failure still inspectable but not trusted
+  ---
+  duration_ms: 0.255471
+  type: 'test'
+  ...
+# Subtest: malformed input safely diagnosed
+ok 76 - malformed input safely diagnosed
+  ---
+  duration_ms: 0.101898
+  type: 'test'
+  ...
+# Subtest: actual capture counts and ordered timestamps
+ok 77 - actual capture counts and ordered timestamps
+  ---
+  duration_ms: 16.577988
+  type: 'test'
+  ...
+# Subtest: capture attaches only actual physical ingress
+ok 78 - capture attaches only actual physical ingress
+  ---
+  duration_ms: 1.700633
+  type: 'test'
+  ...
+# Subtest: recorded byte snapshots are immutable relative to engine
+ok 79 - recorded byte snapshots are immutable relative to engine
+  ---
+  duration_ms: 6.03256
+  type: 'test'
+  ...
+# Subtest: routing changes MAC and TTL while retaining IP direction
+ok 80 - routing changes MAC and TTL while retaining IP direction
+  ---
+  duration_ms: 5.129605
+  type: 'test'
+  ...
+# Subtest: every captured nonroot references an earlier causal arrival
+ok 81 - every captured nonroot references an earlier causal arrival
+  ---
+  duration_ms: 6.069621
+  type: 'test'
+  ...
+# Subtest: bad FCS is captured with exact rejection reason
+ok 82 - bad FCS is captured with exact rejection reason
+  ---
+  duration_ms: 0.530084
+  type: 'test'
+  ...
+# Subtest: stop recording does not stop delivery; restart captures future only
+ok 83 - stop recording does not stop delivery; restart captures future only
+  ---
+  duration_ms: 1.690927
+  type: 'test'
+  ...
+# Subtest: capture interface scoping
+ok 84 - capture interface scoping
+  ---
+  duration_ms: 1.258356
+  type: 'test'
+  ...
+# Subtest: bounded capture and clear preserve network state
+ok 85 - bounded capture and clear preserve network state
+  ---
+  duration_ms: 3.156437
+  type: 'test'
+  ...
+# Subtest: protocol and VLAN filters intersect
+ok 86 - protocol and VLAN filters intersect
+  ---
+  duration_ms: 4.643796
+  type: 'test'
+  ...
+# Subtest: case insensitive search and root filter
+ok 87 - case insensitive search and root filter
+  ---
+  duration_ms: 2.94019
+  type: 'test'
+  ...
+# Subtest: conversation accounting conserves frame and byte totals
+ok 88 - conversation accounting conserves frame and byte totals
+  ---
+  duration_ms: 3.505369
+  type: 'test'
+  ...
+# Subtest: PCAP Ethernet global header and exact records
+ok 89 - PCAP Ethernet global header and exact records
+  ---
+  duration_ms: 4.238208
+  type: 'test'
+  ...
+# Subtest: empty pcap valid header
+ok 90 - empty pcap valid header
+  ---
+  duration_ms: 0.176082
+  type: 'test'
+  ...
+# Subtest: CSV includes stable provenance and escapes quote
+ok 91 - CSV includes stable provenance and escapes quote
+  ---
+  duration_ms: 2.377271
+  type: 'test'
+  ...
+# Subtest: VXLAN header uses 24-bit VNI and omits inner FCS
+ok 92 - VXLAN header uses 24-bit VNI and omits inner FCS
+  ---
+  duration_ms: 6.653357
+  type: 'test'
+  ...
+# Subtest: reactive flow install and actual VXLAN payload delivery
+ok 93 - reactive flow install and actual VXLAN payload delivery
+  ---
+  duration_ms: 56.317237
+  type: 'test'
+  ...
+# Subtest: IPv6 underlay and inner packet delivery
+ok 94 - IPv6 underlay and inner packet delivery
+  ---
+  duration_ms: 30.567472
+  type: 'test'
+  ...
+# Subtest: controller down rejects misses
+ok 95 - controller down rejects misses
+  ---
+  duration_ms: 9.547986
+  type: 'test'
+  ...
+# Subtest: installed static rules work with controller down
+ok 96 - installed static rules work with controller down
+  ---
+  duration_ms: 6.382712
+  type: 'test'
+  ...
+# Subtest: priority and stable tie breaking
+ok 97 - priority and stable tie breaking
+  ---
+  duration_ms: 0.500232
+  type: 'test'
+  ...
+# Subtest: higher priority drop prevents transport
+ok 98 - higher priority drop prevents transport
+  ---
+  duration_ms: 1.392623
+  type: 'test'
+  ...
+# Subtest: reactive entry expires after configured lifetime
+ok 99 - reactive entry expires after configured lifetime
+  ---
+  duration_ms: 7.099044
+  type: 'test'
+  ...
+# Subtest: tenant isolation precedes permissive SDN policies
+ok 100 - tenant isolation precedes permissive SDN policies
+  ---
+  duration_ms: 1.521203
+  type: 'test'
+  ...
+# Subtest: security groups reject a destination port
+ok 101 - security groups reject a destination port
+  ---
+  duration_ms: 1.928175
+  type: 'test'
+  ...
+# Subtest: virtual router required between subnets
+ok 102 - virtual router required between subnets
+  ---
+  duration_ms: 6.900843
+  type: 'test'
+  ...
+# Subtest: NFV schedules actual processing delay
+ok 103 - NFV schedules actual processing delay
+  ---
+  duration_ms: 9.913436
+  type: 'test'
+  ...
+# Subtest: workload relocation to same host uses local delivery
+ok 104 - workload relocation to same host uses local delivery
+  ---
+  duration_ms: 4.387796
+  type: 'test'
+  ...
+# Subtest: offline workload is denied
+ok 105 - offline workload is denied
+  ---
+  duration_ms: 2.22024
+  type: 'test'
+  ...
+# Subtest: physical switch rule drops actual ICMP frames and capture reports reason
+ok 106 - physical switch rule drops actual ICMP frames and capture reports reason
+  ---
+  duration_ms: 6.317909
+  type: 'test'
+  ...
+# Subtest: physical output cannot select a nonmember port
+ok 107 - physical output cannot select a nonmember port
+  ---
+  duration_ms: 1.065137
+  type: 'test'
+  ...
+# Subtest: controller fails before response
+ok 108 - controller fails before response
+  ---
+  duration_ms: 2.031012
+  type: 'test'
+  ...
+# Subtest: blank topology fails safely without service anchors
+ok 109 - blank topology fails safely without service anchors
+  ---
+  duration_ms: 5.224693
+  type: 'test'
+  ...
+# Subtest: inner hop limit models virtual router across subnets
+ok 110 - inner hop limit models virtual router across subnets
+  ---
+  duration_ms: 10.328468
+  type: 'test'
+  ...
+# Subtest: wrong VNI fails receiver validation
+ok 111 - wrong VNI fails receiver validation
+  ---
+  duration_ms: 2.256452
+  type: 'test'
+  ...
+# Subtest: output action follows a valid physical egress without bypassing VLAN admission
+ok 112 - output action follows a valid physical egress without bypassing VLAN admission
+  ---
+  duration_ms: 3.456403
+  type: 'test'
+  ...
+# Subtest: tenant VNI validation and reconfiguration
+ok 113 - tenant VNI validation and reconfiguration
+  ---
+  duration_ms: 3.115004
+  type: 'test'
+  ...
+# Subtest: custom DNS endpoint serves actual IPv4 and IPv6 queries over learned routes
+ok 114 - custom DNS endpoint serves actual IPv4 and IPv6 queries over learned routes
+  ---
+  duration_ms: 41.619394
+  type: 'test'
+  ...
+# Subtest: web application uses reassigned resolver and custom server record
+ok 115 - web application uses reassigned resolver and custom server record
+  ---
+  duration_ms: 46.808704
+  type: 'test'
+  ...
+# Subtest: custom DHCP server, custom VLAN pool, DORA, renewal and expiry
+ok 116 - custom DHCP server, custom VLAN pool, DORA, renewal and expiry
+  ---
+  duration_ms: 17.0193
+  type: 'test'
+  ...
+# Subtest: custom DHCP pool does not alter legacy pools
+ok 117 - custom DHCP pool does not alter legacy pools
+  ---
+  duration_ms: 18.286659
+  type: 'test'
+  ...
+# Subtest: custom NTP server uses actual routed request and response
+ok 118 - custom NTP server uses actual routed request and response
+  ---
+  duration_ms: 7.643679
+  type: 'test'
+  ...
+# Subtest: service roles and per-VLAN pools survive topology export/import
+ok 119 - service roles and per-VLAN pools survive topology export/import
+  ---
+  duration_ms: 7.642056
+  type: 'test'
+  ...
+# Subtest: remove custom service host safely resets role references
+ok 120 - remove custom service host safely resets role references
+  ---
+  duration_ms: 5.61845
+  type: 'test'
+  ...
+# Subtest: reject reassignment during an active DNS transaction, cross-VLAN DHCP, non-host role
+ok 121 - reject reassignment during an active DNS transaction, cross-VLAN DHCP, non-host role
+  ---
+  duration_ms: 6.13971
+  type: 'test'
+  ...
+# Subtest: CRC-32 known vector
+ok 122 - CRC-32 known vector
+  ---
+  duration_ms: 1.530316
+  type: 'test'
+  ...
+# Subtest: 802.1Q TPID TCI and FCS roundtrip
+ok 123 - 802.1Q TPID TCI and FCS roundtrip
+  ---
+  duration_ms: 1.490772
+  type: 'test'
+  ...
+# Subtest: tagged and untagged frame FCS rejection
+ok 124 - tagged and untagged frame FCS rejection
+  ---
+  duration_ms: 0.865801
+  type: 'test'
+  ...
+# Subtest: VLAN reserved identifiers rejected
+ok 125 - VLAN reserved identifiers rejected
+  ---
+  duration_ms: 0.34148
+  type: 'test'
+  ...
+# Subtest: access ingress rejects tagged frames
+ok 126 - access ingress rejects tagged frames
+  ---
+  duration_ms: 0.449849
+  type: 'test'
+  ...
+# Subtest: trunk allowed list and native VLAN classification
+ok 127 - trunk allowed list and native VLAN classification
+  ---
+  duration_ms: 0.376904
+  type: 'test'
+  ...
+# Subtest: default root and alternate port
+ok 128 - default root and alternate port
+  ---
+  duration_ms: 36.747801
+  type: 'test'
+  ...
+# Subtest: bridge ID election changes root
+ok 129 - bridge ID election changes root
+  ---
+  duration_ms: 7.258622
+  type: 'test'
+  ...
+# Subtest: root failure elects next lowest bridge
+ok 130 - root failure elects next lowest bridge
+  ---
+  duration_ms: 1.817778
+  type: 'test'
+  ...
+# Subtest: cost adjustment changes root port
+ok 131 - cost adjustment changes root port
+  ---
+  duration_ms: 3.20282
+  type: 'test'
+  ...
+# Subtest: STP versus RSTP transition timing
+ok 132 - STP versus RSTP transition timing
+  ---
+  duration_ms: 0.809486
+  type: 'test'
+  ...
+# Subtest: broadcast domain isolated across switches
+ok 133 - broadcast domain isolated across switches
+  ---
+  duration_ms: 4.200026
+  type: 'test'
+  ...
+# Subtest: cross VLAN direct MAC frame blocked
+ok 134 - cross VLAN direct MAC frame blocked
+  ---
+  duration_ms: 4.890413
+  type: 'test'
+  ...
+# Subtest: source learning per VLAN and known unicast
+ok 135 - source learning per VLAN and known unicast
+  ---
+  duration_ms: 3.491851
+  type: 'test'
+  ...
+# Subtest: MAC aging removes entries
+ok 136 - MAC aging removes entries
+  ---
+  duration_ms: 2.93114
+  type: 'test'
+  ...
+# Subtest: custom VLAN validation and membership
+ok 137 - custom VLAN validation and membership
+  ---
+  duration_ms: 1.614643
+  type: 'test'
+  ...
+# Subtest: native VLAN mismatch observable
+ok 138 - native VLAN mismatch observable
+  ---
+  duration_ms: 2.746301
+  type: 'test'
+  ...
+# Subtest: trunk pruning prevents VLAN forwarding
+ok 139 - trunk pruning prevents VLAN forwarding
+  ---
+  duration_ms: 1.655288
+  type: 'test'
+  ...
+# Subtest: aggregated link selects single member per logical flood
+ok 140 - aggregated link selects single member per logical flood
+  ---
+  duration_ms: 0.661384
+  type: 'test'
+  ...
+# Subtest: LAG survives one failed member
+ok 141 - LAG survives one failed member
+  ---
+  duration_ms: 3.829715
+  type: 'test'
+  ...
+# Subtest: disabling STP produces bounded loop; recovery stops amplification
+ok 142 - disabling STP produces bounded loop; recovery stops amplification
+  ---
+  duration_ms: 6.850828
+  type: 'test'
+  ...
+# Subtest: IPv4 and IPv6 echo header checksums and hop decrement
+ok 143 - IPv4 and IPv6 echo header checksums and hop decrement
+  ---
+  duration_ms: 0.719292
+  type: 'test'
+  ...
+# Subtest: IPv4 and IPv6 cross VLAN routed echo
+ok 144 - IPv4 and IPv6 cross VLAN routed echo
+  ---
+  duration_ms: 3.546139
+  type: 'test'
+  ...
+# Subtest: router disabled causes cross VLAN timeout; same VLAN still works
+ok 145 - router disabled causes cross VLAN timeout; same VLAN still works
+  ---
+  duration_ms: 1.339713
+  type: 'test'
+  ...
+# Subtest: failed primary trunk recovers real inter VLAN delivery
+ok 146 - failed primary trunk recovers real inter VLAN delivery
+  ---
+  duration_ms: 1.387831
+  type: 'test'
+  ...
+# Subtest: corrupt live frame fails receiver CRC
+ok 147 - corrupt live frame fails receiver CRC
+  ---
+  duration_ms: 0.808146
+  type: 'test'
+  ...
+# Subtest: failed in-flight link discards frame
+ok 148 - failed in-flight link discards frame
+  ---
+  duration_ms: 0.710351
+  type: 'test'
+  ...
+# Subtest: deterministic event ordering
+ok 149 - deterministic event ordering
+  ---
+  duration_ms: 3.616584
+  type: 'test'
+  ...
+# Subtest: line code round trip NRZ-L
+ok 150 - line code round trip NRZ-L
+  ---
+  duration_ms: 1.598257
+  type: 'test'
+  ...
+# Subtest: line code round trip NRZ-I
+ok 151 - line code round trip NRZ-I
+  ---
+  duration_ms: 0.322717
+  type: 'test'
+  ...
+# Subtest: line code round trip RZ
+ok 152 - line code round trip RZ
+  ---
+  duration_ms: 0.103542
+  type: 'test'
+  ...
+# Subtest: line code round trip Manchester
+ok 153 - line code round trip Manchester
+  ---
+  duration_ms: 0.08107
+  type: 'test'
+  ...
+# Subtest: line code round trip Differential Manchester
+ok 154 - line code round trip Differential Manchester
+  ---
+  duration_ms: 0.162457
+  type: 'test'
+  ...
+# Subtest: line code round trip AMI
+ok 155 - line code round trip AMI
+  ---
+  duration_ms: 0.074382
+  type: 'test'
+  ...
+# Subtest: line code round trip Pseudoternary
+ok 156 - line code round trip Pseudoternary
+  ---
+  duration_ms: 0.111387
+  type: 'test'
+  ...
+# Subtest: modulation round trip ASK
+ok 157 - modulation round trip ASK
+  ---
+  duration_ms: 1.633373
+  type: 'test'
+  ...
+# Subtest: modulation round trip FSK
+ok 158 - modulation round trip FSK
+  ---
+  duration_ms: 0.904067
+  type: 'test'
+  ...
+# Subtest: modulation round trip BPSK
+ok 159 - modulation round trip BPSK
+  ---
+  duration_ms: 1.995243
+  type: 'test'
+  ...
+# Subtest: modulation round trip QPSK
+ok 160 - modulation round trip QPSK
+  ---
+  duration_ms: 0.41782
+  type: 'test'
+  ...
+# Subtest: modulation round trip 16-QAM
+ok 161 - modulation round trip 16-QAM
+  ---
+  duration_ms: 0.379778
+  type: 'test'
+  ...
+# Subtest: seeded noise reproducible
+ok 162 - seeded noise reproducible
+  ---
+  duration_ms: 0.36445
+  type: 'test'
+  ...
+# Subtest: channel capacity
+ok 163 - channel capacity
+  ---
+  duration_ms: 0.228877
+  type: 'test'
+  ...
+# Subtest: CRC textbook division
+ok 164 - CRC textbook division
+  ---
+  duration_ms: 0.327298
+  type: 'test'
+  ...
+# Subtest: every single bit detected by CRC
+ok 165 - every single bit detected by CRC
+  ---
+  duration_ms: 0.367316
+  type: 'test'
+  ...
+# Subtest: SECDED all single and double errors
+ok 166 - SECDED all single and double errors
+  ---
+  duration_ms: 0.962309
+  type: 'test'
+  ...
+# Subtest: IPv4 /26 exact boundaries
+ok 167 - IPv4 /26 exact boundaries
+  ---
+  duration_ms: 0.557926
+  type: 'test'
+  ...
+# Subtest: IPv4 prefix extremes
+ok 168 - IPv4 prefix extremes
+  ---
+  duration_ms: 0.137969
+  type: 'test'
+  ...
+# Subtest: IPv6 exact 128-bit arithmetic
+ok 169 - IPv6 exact 128-bit arithmetic
+  ---
+  duration_ms: 0.417208
+  type: 'test'
+  ...
+# Subtest: invalid IP values rejected
+ok 170 - invalid IP values rejected
+  ---
+  duration_ms: 0.329399
+  type: 'test'
+  ...
+# Subtest: VLSM aligned allocations and exhaustion
+ok 171 - VLSM aligned allocations and exhaustion
+  ---
+  duration_ms: 0.312893
+  type: 'test'
+  ...
+# Subtest: route algorithms agree, failure changes next hop
+ok 172 - route algorithms agree, failure changes next hop
+  ---
+  duration_ms: 7.085264
+  type: 'test'
+  ...
+# Subtest: real ARP then echo, cache hit
+ok 173 - real ARP then echo, cache hit
+  ---
+  duration_ms: 11.615671
+  type: 'test'
+  ...
+# Subtest: gateway ARP then routed echo
+ok 174 - gateway ARP then routed echo
+  ---
+  duration_ms: 3.572116
+  type: 'test'
+  ...
+# Subtest: ARP retry and timeout on link failure
+ok 175 - ARP retry and timeout on link failure
+  ---
+  duration_ms: 1.766668
+  type: 'test'
+  ...
+# Subtest: new host participates in actual VLAN, ping and ARP
+ok 176 - new host participates in actual VLAN, ping and ARP
+  ---
+  duration_ms: 2.128295
+  type: 'test'
+  ...
+# Subtest: real frame FCS corruption recorded by analyzer
+ok 177 - real frame FCS corruption recorded by analyzer
+  ---
+  duration_ms: 1.475635
+  type: 'test'
+  ...
+# Subtest: live positions update without replacing topology
+ok 178 - live positions update without replacing topology
+  ---
+  duration_ms: 0.679585
+  type: 'test'
+  ...
+# Subtest: multi-router learned routes forward both IP families
+ok 179 - multi-router learned routes forward both IP families
+  ---
+  duration_ms: 7.136023
+  type: 'test'
+  ...
+# Subtest: link-state alternate route and complete partition
+ok 180 - link-state alternate route and complete partition
+  ---
+  duration_ms: 5.024341
+  type: 'test'
+  ...
+# Subtest: distance-vector and RIP converge and recover
+ok 181 - distance-vector and RIP converge and recover
+  ---
+  duration_ms: 8.677477
+  type: 'test'
+  ...
+# Subtest: static route override changes actual next hop
+ok 182 - static route override changes actual next hop
+  ---
+  duration_ms: 4.796246
+  type: 'test'
+  ...
+# Subtest: TCP and UDP share expanded network
+ok 183 - TCP and UDP share expanded network
+  ---
+  duration_ms: 55.182555
+  type: 'test'
+  ...
+# Subtest: empty project has no service anchors, and remains portable
+ok 184 - empty project has no service anchors, and remains portable
+  ---
+  duration_ms: 28.859811
+  type: 'test'
+  ...
+# Subtest: custom router and hosts without R deliver both families
+ok 185 - custom router and hosts without R deliver both families
+  ---
+  duration_ms: 24.543783
+  type: 'test'
+  ...
+# Subtest: delete any device in freeform, including formerly protected IDs
+ok 186 - delete any device in freeform, including formerly protected IDs
+  ---
+  duration_ms: 2.975648
+  type: 'test'
+  ...
+# Subtest: arbitrary wire IPv4 and IPv6 addressing, actual ARP/NDP and echo
+ok 187 - arbitrary wire IPv4 and IPv6 addressing, actual ARP/NDP and echo
+  ---
+  duration_ms: 11.348951
+  type: 'test'
+  ...
+# Subtest: custom addresses support live TCP and UDP checksums
+ok 188 - custom addresses support live TCP and UDP checksums
+  ---
+  duration_ms: 18.469822
+  type: 'test'
+  ...
+# Subtest: misconfigured gateway and duplicate IP are rejected or fail delivery
+ok 189 - misconfigured gateway and duplicate IP are rejected or fail delivery
+  ---
+  duration_ms: 3.868958
+  type: 'test'
+  ...
+# Subtest: custom addressing and radio binding persist through import/export
+ok 190 - custom addressing and radio binding persist through import/export
+  ---
+  duration_ms: 7.575094
+  type: 'test'
+  ...
+# Subtest: custom DNS resolver and website over actual configured addresses
+ok 191 - custom DNS resolver and website over actual configured addresses
+  ---
+  duration_ms: 17.661821
+  type: 'test'
+  ...
+# Subtest: custom NAT router, independent access links and reverse translation
+ok 192 - custom NAT router, independent access links and reverse translation
+  ---
+  duration_ms: 4.531837
+  type: 'test'
+  ...
+# Subtest: arbitrary VLAN NAT boundary and mapping persisted
+ok 193 - arbitrary VLAN NAT boundary and mapping persisted
+  ---
+  duration_ms: 4.295582
+  type: 'test'
+  ...
+# Subtest: new radio station affects actual traffic and capture
+ok 194 - new radio station affects actual traffic and capture
+  ---
+  duration_ms: 5.003677
+  type: 'test'
+  ...
+# Subtest: rip learns actual next hops and delivers dual-stack traffic
+ok 195 - rip learns actual next hops and delivers dual-stack traffic
+  ---
+  duration_ms: 58.101139
+  type: 'test'
+  ...
+# Subtest: distance-vector learns actual next hops and delivers dual-stack traffic
+ok 196 - distance-vector learns actual next hops and delivers dual-stack traffic
+  ---
+  duration_ms: 19.741385
+  type: 'test'
+  ...
+# Subtest: link-state learns actual next hops and delivers dual-stack traffic
+ok 197 - link-state learns actual next hops and delivers dual-stack traffic
+  ---
+  duration_ms: 21.483529
+  type: 'test'
+  ...
+# Subtest: rip alternate route after failure and restore
+ok 198 - rip alternate route after failure and restore
+  ---
+  duration_ms: 27.027683
+  type: 'test'
+  ...
+# Subtest: distance-vector alternate route after failure and restore
+ok 199 - distance-vector alternate route after failure and restore
+  ---
+  duration_ms: 18.835163
+  type: 'test'
+  ...
+# Subtest: link-state alternate route after failure and restore
+ok 200 - link-state alternate route after failure and restore
+  ---
+  duration_ms: 15.669622
+  type: 'test'
+  ...
+# Subtest: RIP count to infinity, poison reverse eliminates two-router feedback
+ok 201 - RIP count to infinity, poison reverse eliminates two-router feedback
+  ---
+  duration_ms: 9.828661
+  type: 'test'
+  ...
+# Subtest: static route and default route use actual next hops; connected wins
+ok 202 - static route and default route use actual next hops; connected wins
+  ---
+  duration_ms: 22.862401
+  type: 'test'
+  ...
+# Subtest: routing configuration portable and rejects malformed input
+ok 203 - routing configuration portable and rejects malformed input
+  ---
+  duration_ms: 12.871316
+  type: 'test'
+  ...
+# Subtest: learned routes carry TCP and UDP using same clock
+ok 204 - learned routes carry TCP and UDP using same clock
+  ---
+  duration_ms: 54.486364
+  type: 'test'
+  ...
+# Subtest: mismatched native VLAN cannot form a bidirectional router adjacency
+ok 205 - mismatched native VLAN cannot form a bidirectional router adjacency
+  ---
+  duration_ms: 24.460031
+  type: 'test'
+  ...
+# Subtest: great circle equator and symmetry
+ok 206 - great circle equator and symmetry
+  ---
+  duration_ms: 6.327328
+  type: 'test'
+  ...
+# Subtest: New York London distance and fiber propagation
+ok 207 - New York London distance and fiber propagation
+  ---
+  duration_ms: 0.252292
+  type: 'test'
+  ...
+# Subtest: stretch, refractive index, serialization and rate
+ok 208 - stretch, refractive index, serialization and rate
+  ---
+  duration_ms: 9.751018
+  type: 'test'
+  ...
+# Subtest: circular orbit period increases with altitude; geostationary approximate day
+ok 209 - circular orbit period increases with altitude; geostationary approximate day
+  ---
+  duration_ms: 0.336203
+  type: 'test'
+  ...
+# Subtest: orbital position remains constant radius, inclination bounds
+ok 210 - orbital position remains constant radius, inclination bounds
+  ---
+  duration_ms: 0.389454
+  type: 'test'
+  ...
+# Subtest: satellite visibility, range, zenith and far-side rejection
+ok 211 - satellite visibility, range, zenith and far-side rejection
+  ---
+  duration_ms: 7.036057
+  type: 'test'
+  ...
+# Subtest: Doppler sign changes as satellite passes station
+ok 212 - Doppler sign changes as satellite passes station
+  ---
+  duration_ms: 0.266321
+  type: 'test'
+  ...
+# Subtest: frequency reuse reduces cochannel interference
+ok 213 - frequency reuse reduces cochannel interference
+  ---
+  duration_ms: 0.323553
+  type: 'test'
+  ...
+# Subtest: cell power outage and handover on shared clock
+ok 214 - cell power outage and handover on shared clock
+  ---
+  duration_ms: 61.332471
+  type: 'test'
+  ...
+# Subtest: scheduled drive moves device without separate clock
+ok 215 - scheduled drive moves device without separate clock
+  ---
+  duration_ms: 2.286494
+  type: 'test'
+  ...
+# Subtest: WAN bridge actual captured frames use calculated propagation and serialization
+ok 216 - WAN bridge actual captured frames use calculated propagation and serialization
+  ---
+  duration_ms: 56.746795
+  type: 'test'
+  ...
+# Subtest: satellite outage is actual packet loss and capture
+ok 217 - satellite outage is actual packet loss and capture
+  ---
+  duration_ms: 1.294235
+  type: 'test'
+  ...
+# Subtest: visible satellite actual IPv6 ping
+ok 218 - visible satellite actual IPv6 ping
+  ---
+  duration_ms: 31.236765
+  type: 'test'
+  ...
+# Subtest: WAN profile delivers TCP stream and UDP burst on shared engine
+ok 219 - WAN profile delivers TCP stream and UDP burst on shared engine
+  ---
+  duration_ms: 92.965036
+  type: 'test'
+  ...
+# Subtest: detach restores original link conditions and no config mutation
+ok 220 - detach restores original link conditions and no config mutation
+  ---
+  duration_ms: 1.542579
+  type: 'test'
+  ...
+# Subtest: blank topology clears removed bridge
+ok 221 - blank topology clears removed bridge
+  ---
+  duration_ms: 1.768735
+  type: 'test'
+  ...
+# Subtest: orbit time-scale change retains position
+ok 222 - orbit time-scale change retains position
+  ---
+  duration_ms: 0.63961
+  type: 'test'
+  ...
+# Subtest: reject invalid parameters and unknown cables
+ok 223 - reject invalid parameters and unknown cables
+  ---
+  duration_ms: 0.724608
+  type: 'test'
+  ...
+# Subtest: MQTT wildcard semantics and invalid filters
+ok 224 - MQTT wildcard semantics and invalid filters
+  ---
+  duration_ms: 1.38564
+  type: 'test'
+  ...
+# Subtest: MQTT variable remaining length and UTF-8 roundtrip
+ok 225 - MQTT variable remaining length and UTF-8 roundtrip
+  ---
+  duration_ms: 0.944283
+  type: 'test'
+  ...
+# Subtest: MQTT publish control headers
+ok 226 - MQTT publish control headers
+  ---
+  duration_ms: 0.984221
+  type: 'test'
+  ...
+# Subtest: CoAP header, token, URI options and payload roundtrip
+ok 227 - CoAP header, token, URI options and payload roundtrip
+  ---
+  duration_ms: 0.329432
+  type: 'test'
+  ...
+# Subtest: Duty cycle charge and lifetime calculation
+ok 228 - Duty cycle charge and lifetime calculation
+  ---
+  duration_ms: 0.449531
+  type: 'test'
+  ...
+# Subtest: MQTT QoS0 sends no application ACK and actual captured PUBLISH
+ok 229 - MQTT QoS0 sends no application ACK and actual captured PUBLISH
+  ---
+  duration_ms: 51.295559
+  type: 'test'
+  ...
+# Subtest: MQTT QoS1 transport acknowledgment and retained state
+ok 230 - MQTT QoS1 transport acknowledgment and retained state
+  ---
+  duration_ms: 27.140167
+  type: 'test'
+  ...
+# Subtest: QoS1 lost acknowledgment produces duplicate application delivery
+ok 231 - QoS1 lost acknowledgment produces duplicate application delivery
+  ---
+  duration_ms: 33.509374
+  type: 'test'
+  ...
+# Subtest: QoS2 performs four-step handshake and single delivery under ACK loss
+ok 232 - QoS2 performs four-step handshake and single delivery under ACK loss
+  ---
+  duration_ms: 41.477846
+  type: 'test'
+  ...
+# Subtest: No matching filter still accepts publication without subscriber delivery
+ok 233 - No matching filter still accepts publication without subscriber delivery
+  ---
+  duration_ms: 21.571608
+  type: 'test'
+  ...
+# Subtest: Two subscribers route by independent wildcard filters
+ok 234 - Two subscribers route by independent wildcard filters
+  ---
+  duration_ms: 62.23578
+  type: 'test'
+  ...
+# Subtest: Retained messages replay via real TCP session
+ok 235 - Retained messages replay via real TCP session
+  ---
+  duration_ms: 19.970703
+  type: 'test'
+  ...
+# Subtest: IPv6 MQTT captured and delivered
+ok 236 - IPv6 MQTT captured and delivered
+  ---
+  duration_ms: 17.282211
+  type: 'test'
+  ...
+# Subtest: CoAP confirmable POST and response serialized across shared fabric
+ok 237 - CoAP confirmable POST and response serialized across shared fabric
+  ---
+  duration_ms: 7.111297
+  type: 'test'
+  ...
+# Subtest: CoAP confirmable response loss retries once and deduplicates
+ok 238 - CoAP confirmable response loss retries once and deduplicates
+  ---
+  duration_ms: 7.946413
+  type: 'test'
+  ...
+# Subtest: CoAP nonconfirmable response loss does not retry
+ok 239 - CoAP nonconfirmable response loss does not retry
+  ---
+  duration_ms: 4.3257
+  type: 'test'
+  ...
+# Subtest: Local edge operates when broker unavailable; cloud cannot
+ok 240 - Local edge operates when broker unavailable; cloud cannot
+  ---
+  duration_ms: 2.214041
+  type: 'test'
+  ...
+# Subtest: Cloud MQTT actual command and latency
+ok 241 - Cloud MQTT actual command and latency
+  ---
+  duration_ms: 40.751769
+  type: 'test'
+  ...
+# Subtest: Cloud CoAP actual PUT command
+ok 242 - Cloud CoAP actual PUT command
+  ---
+  duration_ms: 7.085541
+  type: 'test'
+  ...
+# Subtest: Depleted battery prevents transmission
+ok 243 - Depleted battery prevents transmission
+  ---
+  duration_ms: 1.249561
+  type: 'test'
+  ...
+# Subtest: Finite periodic sample burst and charge consumption
+ok 244 - Finite periodic sample burst and charge consumption
+  ---
+  duration_ms: 9.052047
+  type: 'test'
+  ...
+# Subtest: Concurrent MQTT samples remain independent
+ok 245 - Concurrent MQTT samples remain independent
+  ---
+  duration_ms: 47.449963
+  type: 'test'
+  ...
+# Subtest: Multiple environments reset sensor models
+ok 246 - Multiple environments reset sensor models
+  ---
+  duration_ms: 1.92939
+  type: 'test'
+  ...
+# Subtest: Physical link failure affects CoAP delivery
+ok 247 - Physical link failure affects CoAP delivery
+  ---
+  duration_ms: 1.919819
+  type: 'test'
+  ...
+# Subtest: Firewall can block actual CoAP routed telemetry
+ok 248 - Firewall can block actual CoAP routed telemetry
+  ---
+  duration_ms: 5.138476
+  type: 'test'
+  ...
+# Subtest: Wireless outage affects actual sensor telemetry
+ok 249 - Wireless outage affects actual sensor telemetry
+  ---
+  duration_ms: 3.381952
+  type: 'test'
+  ...
+# Subtest: Blank topology safe failure
+ok 250 - Blank topology safe failure
+  ---
+  duration_ms: 3.08387
+  type: 'test'
+  ...
+# Subtest: Configurable current consumption updates actual battery deduction
+ok 251 - Configurable current consumption updates actual battery deduction
+  ---
+  duration_ms: 18.928485
+  type: 'test'
+  ...
+# Subtest: MQTT stage points to captured application data rather than handshake
+ok 252 - MQTT stage points to captured application data rather than handshake
+  ---
+  duration_ms: 12.092053
+  type: 'test'
+  ...
+# Subtest: HTTPS journey real DNS TLS HTTP and synthetic telemetry 4
+ok 253 - HTTPS journey real DNS TLS HTTP and synthetic telemetry 4
+  ---
+  duration_ms: 92.94083
+  type: 'test'
+  ...
+# Subtest: HTTPS journey real DNS TLS HTTP and synthetic telemetry 6
+ok 254 - HTTPS journey real DNS TLS HTTP and synthetic telemetry 6
+  ---
+  duration_ms: 64.15142
+  type: 'test'
+  ...
+# Subtest: HTTP journey returns actual serialized cookie
+ok 255 - HTTP journey returns actual serialized cookie
+  ---
+  duration_ms: 57.241922
+  type: 'test'
+  ...
+# Subtest: Secure cookie not sent on modeled HTTP
+ok 256 - Secure cookie not sent on modeled HTTP
+  ---
+  duration_ms: 73.202567
+  type: 'test'
+  ...
+# Subtest: Cookie disabled and third-party blocked produce no profile
+ok 257 - Cookie disabled and third-party blocked produce no profile
+  ---
+  duration_ms: 14.161031
+  type: 'test'
+  ...
+# Subtest: Metadata minimization changes actual telemetry bytes
+ok 258 - Metadata minimization changes actual telemetry bytes
+  ---
+  duration_ms: 20.198238
+  type: 'test'
+  ...
+# Subtest: Profile updates only after actual tracker delivery
+ok 259 - Profile updates only after actual tracker delivery
+  ---
+  duration_ms: 18.949594
+  type: 'test'
+  ...
+# Subtest: Privacy controls snapshotted and clear data without erasing captures
+ok 260 - Privacy controls snapshotted and clear data without erasing captures
+  ---
+  duration_ms: 27.05329
+  type: 'test'
+  ...
+# Subtest: DNS failure prevents tracking and transport
+ok 261 - DNS failure prevents tracking and transport
+  ---
+  duration_ms: 4.692524
+  type: 'test'
+  ...
+# Subtest: Actual new host DHCP and connectivity
+ok 262 - Actual new host DHCP and connectivity
+  ---
+  duration_ms: 19.327107
+  type: 'test'
+  ...
+# Subtest: DHCP fails if server unavailable
+ok 263 - DHCP fails if server unavailable
+  ---
+  duration_ms: 5.89266
+  type: 'test'
+  ...
+# Subtest: Upload actual HTTP POST with exact binary data 4
+ok 264 - Upload actual HTTP POST with exact binary data 4
+  ---
+  duration_ms: 80.019547
+  type: 'test'
+  ...
+# Subtest: Upload actual HTTP POST with exact binary data 6
+ok 265 - Upload actual HTTP POST with exact binary data 6
+  ---
+  duration_ms: 38.69486
+  type: 'test'
+  ...
+# Subtest: Actual application journey message
+ok 266 - Actual application journey message
+  ---
+  duration_ms: 11.347411
+  type: 'test'
+  ...
+# Subtest: Actual application journey video
+ok 267 - Actual application journey video
+  ---
+  duration_ms: 152.162913
+  type: 'test'
+  ...
+# Subtest: Actual application journey voice
+ok 268 - Actual application journey voice
+  ---
+  duration_ms: 30.971572
+  type: 'test'
+  ...
+# Subtest: Media journey cannot succeed with zero delivery
+ok 269 - Media journey cannot succeed with zero delivery
+  ---
+  duration_ms: 8.838383
+  type: 'test'
+  ...
+# Subtest: NAT probe uses dedicated actual translation exchange
+ok 270 - NAT probe uses dedicated actual translation exchange
+  ---
+  duration_ms: 22.726938
+  type: 'test'
+  ...
+# Subtest: CDN cache hit followed by actual HTTP
+ok 271 - CDN cache hit followed by actual HTTP
+  ---
+  duration_ms: 27.346601
+  type: 'test'
+  ...
+# Subtest: Cloud optional actual encapsulated UDP
+ok 272 - Cloud optional actual encapsulated UDP
+  ---
+  duration_ms: 14.785583
+  type: 'test'
+  ...
+# Subtest: Backbone live cable profile affects journey
+ok 273 - Backbone live cable profile affects journey
+  ---
+  duration_ms: 9.623382
+  type: 'test'
+  ...
+# Subtest: Wi-Fi outage prevents real journey
+ok 274 - Wi-Fi outage prevents real journey
+  ---
+  duration_ms: 9.541597
+  type: 'test'
+  ...
+# Subtest: Invalid action and overlapping journey rejected
+ok 275 - Invalid action and overlapping journey rejected
+  ---
+  duration_ms: 37.046817
+  type: 'test'
+  ...
+# Subtest: Structural edits blocked while logical CDN journey is pending
+ok 276 - Structural edits blocked while logical CDN journey is pending
+  ---
+  duration_ms: 10.576905
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: line
+ok 277 - Learning mission verified: line
+  ---
+  duration_ms: 53.37766
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: crc
+ok 278 - Learning mission verified: crc
+  ---
+  duration_ms: 5.077224
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: hamming
+ok 279 - Learning mission verified: hamming
+  ---
+  duration_ms: 1.809259
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: capacity
+ok 280 - Learning mission verified: capacity
+  ---
+  duration_ms: 1.173498
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: arq
+ok 281 - Learning mission verified: arq
+  ---
+  duration_ms: 3.904347
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: modulation
+ok 282 - Learning mission verified: modulation
+  ---
+  duration_ms: 1.718219
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: mux
+ok 283 - Learning mission verified: mux
+  ---
+  duration_ms: 2.15503
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: medium
+ok 284 - Learning mission verified: medium
+  ---
+  duration_ms: 3.708354
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: subnet
+ok 285 - Learning mission verified: subnet
+  ---
+  duration_ms: 2.146285
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: ethernet
+ok 286 - Learning mission verified: ethernet
+  ---
+  duration_ms: 6.867215
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: vlan
+ok 287 - Learning mission verified: vlan
+  ---
+  duration_ms: 18.303352
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: stp
+ok 288 - Learning mission verified: stp
+  ---
+  duration_ms: 2.317905
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: builder
+ok 289 - Learning mission verified: builder
+  ---
+  duration_ms: 13.330787
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: capture
+ok 290 - Learning mission verified: capture
+  ---
+  duration_ms: 3.871477
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: neighbor
+ok 291 - Learning mission verified: neighbor
+  ---
+  duration_ms: 10.686573
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: routing
+ok 292 - Learning mission verified: routing
+  ---
+  duration_ms: 27.52014
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: fragment
+ok 293 - Learning mission verified: fragment
+  ---
+  duration_ms: 14.500714
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: udp
+ok 294 - Learning mission verified: udp
+  ---
+  duration_ms: 19.839494
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: tcp
+ok 295 - Learning mission verified: tcp
+  ---
+  duration_ms: 39.02643
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: congestion
+ok 296 - Learning mission verified: congestion
+  ---
+  duration_ms: 35.723475
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: flow-control
+ok 297 - Learning mission verified: flow-control
+  ---
+  duration_ms: 12.620113
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: dns
+ok 298 - Learning mission verified: dns
+  ---
+  duration_ms: 4.116407
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: dhcp
+ok 299 - Learning mission verified: dhcp
+  ---
+  duration_ms: 7.991878
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: nat
+ok 300 - Learning mission verified: nat
+  ---
+  duration_ms: 7.396619
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: http
+ok 301 - Learning mission verified: http
+  ---
+  duration_ms: 21.016296
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: wifi
+ok 302 - Learning mission verified: wifi
+  ---
+  duration_ms: 1.224355
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: orbit
+ok 303 - Learning mission verified: orbit
+  ---
+  duration_ms: 0.847205
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: wan
+ok 304 - Learning mission verified: wan
+  ---
+  duration_ms: 3.740159
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: cdn
+ok 305 - Learning mission verified: cdn
+  ---
+  duration_ms: 2.254692
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: datacenter
+ok 306 - Learning mission verified: datacenter
+  ---
+  duration_ms: 1.839276
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: bgp
+ok 307 - Learning mission verified: bgp
+  ---
+  duration_ms: 1.377714
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: cloud
+ok 308 - Learning mission verified: cloud
+  ---
+  duration_ms: 6.725461
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: iot
+ok 309 - Learning mission verified: iot
+  ---
+  duration_ms: 68.282205
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: sdn
+ok 310 - Learning mission verified: sdn
+  ---
+  duration_ms: 10.581951
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: coap
+ok 311 - Learning mission verified: coap
+  ---
+  duration_ms: 4.415109
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: firewall
+ok 312 - Learning mission verified: firewall
+  ---
+  duration_ms: 4.638986
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: snmp
+ok 313 - Learning mission verified: snmp
+  ---
+  duration_ms: 3.497658
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: cli
+ok 314 - Learning mission verified: cli
+  ---
+  duration_ms: 8.92989
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: privacy
+ok 315 - Learning mission verified: privacy
+  ---
+  duration_ms: 18.261646
+  type: 'test'
+  ...
+# Subtest: Learning mission verified: incident
+ok 316 - Learning mission verified: incident
+  ---
+  duration_ms: 3.882885
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: line
+ok 317 - Wrong experiment does not pass: line
+  ---
+  duration_ms: 1.464007
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: crc
+ok 318 - Wrong experiment does not pass: crc
+  ---
+  duration_ms: 0.96981
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: hamming
+ok 319 - Wrong experiment does not pass: hamming
+  ---
+  duration_ms: 0.931473
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: capacity
+ok 320 - Wrong experiment does not pass: capacity
+  ---
+  duration_ms: 0.994427
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: arq
+ok 321 - Wrong experiment does not pass: arq
+  ---
+  duration_ms: 1.307658
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: subnet
+ok 322 - Wrong experiment does not pass: subnet
+  ---
+  duration_ms: 1.550531
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: ethernet
+ok 323 - Wrong experiment does not pass: ethernet
+  ---
+  duration_ms: 2.490578
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: vlan
+ok 324 - Wrong experiment does not pass: vlan
+  ---
+  duration_ms: 3.316474
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: stp
+ok 325 - Wrong experiment does not pass: stp
+  ---
+  duration_ms: 1.098212
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: builder
+ok 326 - Wrong experiment does not pass: builder
+  ---
+  duration_ms: 2.221584
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: capture
+ok 327 - Wrong experiment does not pass: capture
+  ---
+  duration_ms: 2.640249
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: udp
+ok 328 - Wrong experiment does not pass: udp
+  ---
+  duration_ms: 17.934827
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: tcp
+ok 329 - Wrong experiment does not pass: tcp
+  ---
+  duration_ms: 20.398447
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: congestion
+ok 330 - Wrong experiment does not pass: congestion
+  ---
+  duration_ms: 49.52858
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: dns
+ok 331 - Wrong experiment does not pass: dns
+  ---
+  duration_ms: 14.772404
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: dhcp
+ok 332 - Wrong experiment does not pass: dhcp
+  ---
+  duration_ms: 2.061315
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: nat
+ok 333 - Wrong experiment does not pass: nat
+  ---
+  duration_ms: 7.627113
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: http
+ok 334 - Wrong experiment does not pass: http
+  ---
+  duration_ms: 24.13981
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: wifi
+ok 335 - Wrong experiment does not pass: wifi
+  ---
+  duration_ms: 0.819868
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: wan
+ok 336 - Wrong experiment does not pass: wan
+  ---
+  duration_ms: 1.444667
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: bgp
+ok 337 - Wrong experiment does not pass: bgp
+  ---
+  duration_ms: 0.777562
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: cloud
+ok 338 - Wrong experiment does not pass: cloud
+  ---
+  duration_ms: 0.589936
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: iot
+ok 339 - Wrong experiment does not pass: iot
+  ---
+  duration_ms: 26.911598
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: firewall
+ok 340 - Wrong experiment does not pass: firewall
+  ---
+  duration_ms: 1.973068
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: snmp
+ok 341 - Wrong experiment does not pass: snmp
+  ---
+  duration_ms: 9.083809
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: incident
+ok 342 - Wrong experiment does not pass: incident
+  ---
+  duration_ms: 2.40571
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: cli
+ok 343 - Wrong experiment does not pass: cli
+  ---
+  duration_ms: 1.472709
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: privacy
+ok 344 - Wrong experiment does not pass: privacy
+  ---
+  duration_ms: 22.174758
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: modulation
+ok 345 - Wrong experiment does not pass: modulation
+  ---
+  duration_ms: 1.080369
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: mux
+ok 346 - Wrong experiment does not pass: mux
+  ---
+  duration_ms: 1.018631
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: medium
+ok 347 - Wrong experiment does not pass: medium
+  ---
+  duration_ms: 3.486071
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: neighbor
+ok 348 - Wrong experiment does not pass: neighbor
+  ---
+  duration_ms: 2.84011
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: fragment
+ok 349 - Wrong experiment does not pass: fragment
+  ---
+  duration_ms: 2.641394
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: flow-control
+ok 350 - Wrong experiment does not pass: flow-control
+  ---
+  duration_ms: 14.639878
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: orbit
+ok 351 - Wrong experiment does not pass: orbit
+  ---
+  duration_ms: 1.067707
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: datacenter
+ok 352 - Wrong experiment does not pass: datacenter
+  ---
+  duration_ms: 1.389414
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: sdn
+ok 353 - Wrong experiment does not pass: sdn
+  ---
+  duration_ms: 1.123015
+  type: 'test'
+  ...
+# Subtest: Wrong experiment does not pass: coap
+ok 354 - Wrong experiment does not pass: coap
+  ---
+  duration_ms: 2.942899
+  type: 'test'
+  ...
+# Subtest: Every curriculum mission has valid knowledge check, unique id and path
+ok 355 - Every curriculum mission has valid knowledge check, unique id and path
+  ---
+  duration_ms: 0.457691
+  type: 'test'
+  ...
+# Subtest: No evidence before actual simulation events
+ok 356 - No evidence before actual simulation events
+  ---
+  duration_ms: 3.016486
+  type: 'test'
+  ...
+# Subtest: DHCP mission halts with an active lease before future expiration
+ok 357 - DHCP mission halts with an active lease before future expiration
+  ---
+  duration_ms: 4.609598
+  type: 'test'
+  ...
+# Subtest: Flow control mission preserves same live session between two steps
+ok 358 - Flow control mission preserves same live session between two steps
+  ---
+  duration_ms: 19.796926
+  type: 'test'
+  ...
+# Subtest: Invalid actions and duplicate mission completion rejected
+ok 359 - Invalid actions and duplicate mission completion rejected
+  ---
+  duration_ms: 17.02116
+  type: 'test'
+  ...
+# Subtest: Local record sanitizes malformed values and unknown IDs
+ok 360 - Local record sanitizes malformed values and unknown IDs
+  ---
+  duration_ms: 1.425501
+  type: 'test'
+  ...
+# Subtest: ARQ recovery sw
+ok 361 - ARQ recovery sw
+  ---
+  duration_ms: 3.039465
+  type: 'test'
+  ...
+# Subtest: ARQ recovery gbn
+ok 362 - ARQ recovery gbn
+  ---
+  duration_ms: 0.386184
+  type: 'test'
+  ...
+# Subtest: ARQ recovery sr
+ok 363 - ARQ recovery sr
+  ---
+  duration_ms: 1.365934
+  type: 'test'
+  ...
+# Subtest: selective repeat saves retransmissions vs Go-Back-N
+ok 364 - selective repeat saves retransmissions vs Go-Back-N
+  ---
+  duration_ms: 0.463504
+  type: 'test'
+  ...
+# Subtest: retry cap for persistent loss
+ok 365 - retry cap for persistent loss
+  ---
+  duration_ms: 0.263785
+  type: 'test'
+  ...
+# Subtest: lost acknowledgments and corruption
+ok 366 - lost acknowledgments and corruption
+  ---
+  duration_ms: 0.804981
+  type: 'test'
+  ...
+# Subtest: window sequence bounds
+ok 367 - window sequence bounds
+  ---
+  duration_ms: 0.51487
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability pure
+ok 368 - medium conservation and repeatability pure
+  ---
+  duration_ms: 6.110626
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability slotted
+ok 369 - medium conservation and repeatability slotted
+  ---
+  duration_ms: 2.5949
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability 1-persistent
+ok 370 - medium conservation and repeatability 1-persistent
+  ---
+  duration_ms: 3.219524
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability non-persistent
+ok 371 - medium conservation and repeatability non-persistent
+  ---
+  duration_ms: 1.9264
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability p-persistent
+ok 372 - medium conservation and repeatability p-persistent
+  ---
+  duration_ms: 1.752657
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability csma-cd
+ok 373 - medium conservation and repeatability csma-cd
+  ---
+  duration_ms: 3.235189
+  type: 'test'
+  ...
+# Subtest: medium conservation and repeatability csma-ca
+ok 374 - medium conservation and repeatability csma-ca
+  ---
+  duration_ms: 2.226911
+  type: 'test'
+  ...
+# Subtest: same external arrivals across all medium models
+ok 375 - same external arrivals across all medium models
+  ---
+  duration_ms: 1.654838
+  type: 'test'
+  ...
+# Subtest: slotted ALOHA alignment
+ok 376 - slotted ALOHA alignment
+  ---
+  duration_ms: 0.78702
+  type: 'test'
+  ...
+# Subtest: multiplex recovery tdm
+ok 377 - multiplex recovery tdm
+  ---
+  duration_ms: 0.383907
+  type: 'test'
+  ...
+# Subtest: multiplex recovery statistical
+ok 378 - multiplex recovery statistical
+  ---
+  duration_ms: 0.094443
+  type: 'test'
+  ...
+# Subtest: multiplex recovery fdm
+ok 379 - multiplex recovery fdm
+  ---
+  duration_ms: 0.680215
+  type: 'test'
+  ...
+# Subtest: multiplex recovery wdm
+ok 380 - multiplex recovery wdm
+  ---
+  duration_ms: 0.776046
+  type: 'test'
+  ...
+# Subtest: router returns actual ICMP MTU error IPv4
+ok 381 - router returns actual ICMP MTU error IPv4
+  ---
+  duration_ms: 69.511865
+  type: 'test'
+  ...
+# Subtest: router returns actual ICMP MTU error IPv6
+ok 382 - router returns actual ICMP MTU error IPv6
+  ---
+  duration_ms: 41.839844
+  type: 'test'
+  ...
+# Subtest: local MTU error is not a fabricated router reply
+ok 383 - local MTU error is not a fabricated router reply
+  ---
+  duration_ms: 11.520197
+  type: 'test'
+  ...
+# Subtest: IPv4 fragmentation still succeeds when DF clear
+ok 384 - IPv4 fragmentation still succeeds when DF clear
+  ---
+  duration_ms: 24.63311
+  type: 'test'
+  ...
+# Subtest: IPv6 transport oversized frame yields real ICMP PTB and cached report
+ok 385 - IPv6 transport oversized frame yields real ICMP PTB and cached report
+  ---
+  duration_ms: 20.061003
+  type: 'test'
+  ...
+# Subtest: SNMP GET BER roundtrip
+ok 386 - SNMP GET BER roundtrip
+  ---
+  duration_ms: 2.225179
+  type: 'test'
+  ...
+# Subtest: BER long lengths and multibyte OID
+ok 387 - BER long lengths and multibyte OID
+  ---
+  duration_ms: 0.479946
+  type: 'test'
+  ...
+# Subtest: rejects truncated BER
+ok 388 - rejects truncated BER
+  ---
+  duration_ms: 0.312432
+  type: 'test'
+  ...
+# Subtest: counter32 maximum
+ok 389 - counter32 maximum
+  ---
+  duration_ms: 0.310055
+  type: 'test'
+  ...
+# Subtest: actual IPv4 GET response and capture
+ok 390 - actual IPv4 GET response and capture
+  ---
+  duration_ms: 24.012145
+  type: 'test'
+  ...
+# Subtest: actual IPv6 GET
+ok 391 - actual IPv6 GET
+  ---
+  duration_ms: 9.273801
+  type: 'test'
+  ...
+# Subtest: unknown OID error
+ok 392 - unknown OID error
+  ---
+  duration_ms: 3.536048
+  type: 'test'
+  ...
+# Subtest: community mismatch timeout
+ok 393 - community mismatch timeout
+  ---
+  duration_ms: 2.510134
+  type: 'test'
+  ...
+# Subtest: trap wire and actual decoded OID
+ok 394 - trap wire and actual decoded OID
+  ---
+  duration_ms: 3.351225
+  type: 'test'
+  ...
+# Subtest: syslog codec
+ok 395 - syslog codec
+  ---
+  duration_ms: 0.573064
+  type: 'test'
+  ...
+# Subtest: wire syslog
+ok 396 - wire syslog
+  ---
+  duration_ms: 2.249935
+  type: 'test'
+  ...
+# Subtest: automatic notifications from live link state change
+ok 397 - automatic notifications from live link state change
+  ---
+  duration_ms: 3.236805
+  type: 'test'
+  ...
+# Subtest: MIB counters reflect traffic
+ok 398 - MIB counters reflect traffic
+  ---
+  duration_ms: 2.976649
+  type: 'test'
+  ...
+# Subtest: SLA sampled success and loss
+ok 399 - SLA sampled success and loss
+  ---
+  duration_ms: 3.716548
+  type: 'test'
+  ...
+# Subtest: time-weighted link uptime
+ok 400 - time-weighted link uptime
+  ---
+  duration_ms: 0.924423
+  type: 'test'
+  ...
+# Subtest: incident diagnosis and verified recovery cable
+ok 401 - incident diagnosis and verified recovery cable
+  ---
+  duration_ms: 3.411581
+  type: 'test'
+  ...
+# Subtest: incident diagnosis and verified recovery power
+ok 402 - incident diagnosis and verified recovery power
+  ---
+  duration_ms: 2.061786
+  type: 'test'
+  ...
+# Subtest: incident diagnosis and verified recovery dns
+ok 403 - incident diagnosis and verified recovery dns
+  ---
+  duration_ms: 5.324793
+  type: 'test'
+  ...
+# Subtest: incident diagnosis and verified recovery latency
+ok 404 - incident diagnosis and verified recovery latency
+  ---
+  duration_ms: 3.344564
+  type: 'test'
+  ...
+# Subtest: traceroute uses existing routed probes
+ok 405 - traceroute uses existing routed probes
+  ---
+  duration_ms: 2.746953
+  type: 'test'
+  ...
+# Subtest: blank topology does not break monitor
+ok 406 - blank topology does not break monitor
+  ---
+  duration_ms: 2.547054
+  type: 'test'
+  ...
+# Subtest: bounded probe burst
+ok 407 - bounded probe burst
+  ---
+  duration_ms: 5.922223
+  type: 'test'
+  ...
+# Subtest: three scheduled SNMP polls
+ok 408 - three scheduled SNMP polls
+  ---
+  duration_ms: 5.188484
+  type: 'test'
+  ...
+# Subtest: sampled SLA is scoped to selected endpoints and current threshold
+ok 409 - sampled SLA is scoped to selected endpoints and current threshold
+  ---
+  duration_ms: 1.724456
+  type: 'test'
+  ...
+# Subtest: blind incident needs observed diagnostic failure before diagnosis
+ok 410 - blind incident needs observed diagnostic failure before diagnosis
+  ---
+  duration_ms: 1.346707
+  type: 'test'
+  ...
+# Subtest: SNMP passes actual custom routed topology
+ok 411 - SNMP passes actual custom routed topology
+  ---
+  duration_ms: 6.32865
+  type: 'test'
+  ...
+# Subtest: firewall blocks actual SNMP and timeout recorded
+ok 412 - firewall blocks actual SNMP and timeout recorded
+  ---
+  duration_ms: 3.21426
+  type: 'test'
+  ...
+# Subtest: agent uptime resets after observed power cycle
+ok 413 - agent uptime resets after observed power cycle
+  ---
+  duration_ms: 0.960202
+  type: 'test'
+  ...
+# Subtest: reno IPv4 delivers exact bytes and closes
+ok 414 - reno IPv4 delivers exact bytes and closes
+  ---
+  duration_ms: 139.799695
+  type: 'test'
+  ...
+# Subtest: reno IPv6 delivers exact bytes and closes
+ok 415 - reno IPv6 delivers exact bytes and closes
+  ---
+  duration_ms: 142.035562
+  type: 'test'
+  ...
+# Subtest: tahoe IPv4 delivers exact bytes and closes
+ok 416 - tahoe IPv4 delivers exact bytes and closes
+  ---
+  duration_ms: 107.877533
+  type: 'test'
+  ...
+# Subtest: tahoe IPv6 delivers exact bytes and closes
+ok 417 - tahoe IPv6 delivers exact bytes and closes
+  ---
+  duration_ms: 128.697749
+  type: 'test'
+  ...
+# Subtest: initial congestion window limits first flight
+ok 418 - initial congestion window limits first flight
+  ---
+  duration_ms: 5.856717
+  type: 'test'
+  ...
+# Subtest: receiver window remains upper bound when congestion control enabled
+ok 419 - receiver window remains upper bound when congestion control enabled
+  ---
+  duration_ms: 218.717337
+  type: 'test'
+  ...
+# Subtest: slow start uses ACKed bytes, threshold triggers congestion avoidance
+ok 420 - slow start uses ACKed bytes, threshold triggers congestion avoidance
+  ---
+  duration_ms: 134.785035
+  type: 'test'
+  ...
+# Subtest: reno fast retransmit uses three data-generated duplicate ACKs
+ok 421 - reno fast retransmit uses three data-generated duplicate ACKs
+  ---
+  duration_ms: 150.927889
+  type: 'test'
+  ...
+# Subtest: tahoe fast retransmit uses three data-generated duplicate ACKs
+ok 422 - tahoe fast retransmit uses three data-generated duplicate ACKs
+  ---
+  duration_ms: 146.355666
+  type: 'test'
+  ...
+# Subtest: Reno exits fast recovery on advancing ACK
+ok 423 - Reno exits fast recovery on advancing ACK
+  ---
+  duration_ms: 121.041005
+  type: 'test'
+  ...
+# Subtest: data timeout resets cwnd to one MSS
+ok 424 - data timeout resets cwnd to one MSS
+  ---
+  duration_ms: 111.503928
+  type: 'test'
+  ...
+# Subtest: window updates do not count as duplicate data ACKs
+ok 425 - window updates do not count as duplicate data ACKs
+  ---
+  duration_ms: 3.664476
+  type: 'test'
+  ...
+# Subtest: finite queue tail drop, bounded depth and exact accounting
+ok 426 - finite queue tail drop, bounded depth and exact accounting
+  ---
+  duration_ms: 2.045462
+  type: 'test'
+  ...
+# Subtest: fifo scheduler is nonpreemptive and orders waiting frames
+ok 427 - fifo scheduler is nonpreemptive and orders waiting frames
+  ---
+  duration_ms: 2.111543
+  type: 'test'
+  ...
+# Subtest: priority scheduler is nonpreemptive and orders waiting frames
+ok 428 - priority scheduler is nonpreemptive and orders waiting frames
+  ---
+  duration_ms: 1.848458
+  type: 'test'
+  ...
+# Subtest: weighted scheduler is nonpreemptive and orders waiting frames
+ok 429 - weighted scheduler is nonpreemptive and orders waiting frames
+  ---
+  duration_ms: 3.05045
+  type: 'test'
+  ...
+# Subtest: shaping paces starts at configured rate separate from serialization
+ok 430 - shaping paces starts at configured rate separate from serialization
+  ---
+  duration_ms: 2.305099
+  type: 'test'
+  ...
+# Subtest: directions have independent queues and serialization
+ok 431 - directions have independent queues and serialization
+  ---
+  duration_ms: 0.905378
+  type: 'test'
+  ...
+# Subtest: unavailable queued egress is accounted and queue drains
+ok 432 - unavailable queued egress is accounted and queue drains
+  ---
+  duration_ms: 1.320563
+  type: 'test'
+  ...
+# Subtest: cannot replace active bottleneck; live policy and rate edits allowed
+ok 433 - cannot replace active bottleneck; live policy and rate edits allowed
+  ---
+  duration_ms: 1.661976
+  type: 'test'
+  ...
+# Subtest: invalid settings and invalid algorithm are rejected
+ok 434 - invalid settings and invalid algorithm are rejected
+  ---
+  duration_ms: 2.4931
+  type: 'test'
+  ...
+# Subtest: TCP and UDP share bottleneck with actual captures and causal parents
+ok 435 - TCP and UDP share bottleneck with actual captures and causal parents
+  ---
+  duration_ms: 324.172515
+  type: 'test'
+  ...
+# Subtest: two controlled comparisons deterministic and independent
+ok 436 - two controlled comparisons deterministic and independent
+  ---
+  duration_ms: 402.473202
+  type: 'test'
+  ...
+# Subtest: disabled performance path retains original serialization and no queues
+ok 437 - disabled performance path retains original serialization and no queues
+  ---
+  duration_ms: 50.308555
+  type: 'test'
+  ...
+# Subtest: production build generates canonical, image metadata, sitemap and robots for the supplied origin
+ok 438 - production build generates canonical, image metadata, sitemap and robots for the supplied origin
+  ---
+  duration_ms: 89.759522
+  type: 'test'
+  ...
+# Subtest: preview uses the production host and noindex
+ok 439 - preview uses the production host and noindex
+  ---
+  duration_ms: 49.7186
+  type: 'test'
+  ...
+# Subtest: unknown domain does not invent a canonical or sitemap
+ok 440 - unknown domain does not invent a canonical or sitemap
+  ---
+  duration_ms: 54.987553
+  type: 'test'
+  ...
+# Subtest: release rejects non-HTTPS and non-origin URLs
+ok 441 - release rejects non-HTTPS and non-origin URLs
+  ---
+  duration_ms: 199.496973
+  type: 'test'
+  ...
+# Subtest: all module imports in static output resolve to local source files
+ok 442 - all module imports in static output resolve to local source files
+  ---
+  duration_ms: 1301.889206
+  type: 'test'
+  ...
+# Subtest: disabled security preserves routed ping
+ok 443 - disabled security preserves routed ping
+  ---
+  duration_ms: 20.372347
+  type: 'test'
+  ...
+# Subtest: default deny blocks actual frame at router and records capture
+ok 444 - default deny blocks actual frame at router and records capture
+  ---
+  duration_ms: 2.436081
+  type: 'test'
+  ...
+# Subtest: ordered ACL and IPv4 CIDR match
+ok 445 - ordered ACL and IPv4 CIDR match
+  ---
+  duration_ms: 3.679885
+  type: 'test'
+  ...
+# Subtest: stateful ICMP response passes default deny
+ok 446 - stateful ICMP response passes default deny
+  ---
+  duration_ms: 2.296616
+  type: 'test'
+  ...
+# Subtest: IPv6 prefix rule and echo reply
+ok 447 - IPv6 prefix rule and echo reply
+  ---
+  duration_ms: 7.306777
+  type: 'test'
+  ...
+# Subtest: stateless directional policy blocks echo reply
+ok 448 - stateless directional policy blocks echo reply
+  ---
+  duration_ms: 2.125236
+  type: 'test'
+  ...
+# Subtest: DMZ allows HTTPS port TCP session with exact delivered bytes
+ok 449 - DMZ allows HTTPS port TCP session with exact delivered bytes
+  ---
+  duration_ms: 20.677808
+  type: 'test'
+  ...
+# Subtest: DMZ denies unlisted port
+ok 450 - DMZ denies unlisted port
+  ---
+  duration_ms: 4.525094
+  type: 'test'
+  ...
+# Subtest: IDS alerts but permits actual UDP workload; IPS drops
+ok 451 - IDS alerts but permits actual UDP workload; IPS drops
+  ---
+  duration_ms: 17.880278
+  type: 'test'
+  ...
+# Subtest: live DNS guard accepts configured resolver
+ok 452 - live DNS guard accepts configured resolver
+  ---
+  duration_ms: 4.039227
+  type: 'test'
+  ...
+# Subtest: binding audits are labeled synthetic and distinguish mismatch
+ok 453 - binding audits are labeled synthetic and distinguish mismatch
+  ---
+  duration_ms: 0.677404
+  type: 'test'
+  ...
+# Subtest: rule validation and CIDR family mismatch
+ok 454 - rule validation and CIDR family mismatch
+  ---
+  duration_ms: 0.33246
+  type: 'test'
+  ...
+# Subtest: connection expiration and rule update invalidate state
+ok 455 - connection expiration and rule update invalidate state
+  ---
+  duration_ms: 1.474795
+  type: 'test'
+  ...
+# Subtest: AES-GCM exact Unicode recovery and tamper rejection
+ok 456 - AES-GCM exact Unicode recovery and tamper rejection
+  ---
+  duration_ms: 13.931948
+  type: 'test'
+  ...
+# Subtest: encrypted datagram actual IPv4 and IPv6 wire delivery
+ok 457 - encrypted datagram actual IPv4 and IPv6 wire delivery
+  ---
+  duration_ms: 5.183091
+  type: 'test'
+  ...
+# Subtest: damaged sealed data passes UDP checksum but fails authentication
+ok 458 - damaged sealed data passes UDP checksum but fails authentication
+  ---
+  duration_ms: 2.064435
+  type: 'test'
+  ...
+# Subtest: firewall blocks encrypted datagram and receiver times out
+ok 459 - firewall blocks encrypted datagram and receiver times out
+  ---
+  duration_ms: 1.609962
+  type: 'test'
+  ...
+# Subtest: blank topology disables old security hooks
+ok 460 - blank topology disables old security hooks
+  ---
+  duration_ms: 1.676226
+  type: 'test'
+  ...
+# Subtest: three-zone DMZ creates actual VLAN host and limits routed access
+ok 461 - three-zone DMZ creates actual VLAN host and limits routed access
+  ---
+  duration_ms: 9.553679
+  type: 'test'
+  ...
+# Subtest: legitimate ARP resolution under guard
+ok 462 - legitimate ARP resolution under guard
+  ---
+  duration_ms: 3.837983
+  type: 'test'
+  ...
+# Subtest: encrypted inner IP packet validated and unwrapped
+ok 463 - encrypted inner IP packet validated and unwrapped
+  ---
+  duration_ms: 7.479751
+  type: 'test'
+  ...
+# Subtest: DNS query reference header and question
+ok 464 - DNS query reference header and question
+  ---
+  duration_ms: 2.802143
+  type: 'test'
+  ...
+# Subtest: DNS A record roundtrip
+ok 465 - DNS A record roundtrip
+  ---
+  duration_ms: 0.847281
+  type: 'test'
+  ...
+# Subtest: DNS AAAA record roundtrip
+ok 466 - DNS AAAA record roundtrip
+  ---
+  duration_ms: 0.722158
+  type: 'test'
+  ...
+# Subtest: DNS CNAME record roundtrip
+ok 467 - DNS CNAME record roundtrip
+  ---
+  duration_ms: 0.307545
+  type: 'test'
+  ...
+# Subtest: DNS NS record roundtrip
+ok 468 - DNS NS record roundtrip
+  ---
+  duration_ms: 0.443035
+  type: 'test'
+  ...
+# Subtest: DNS MX record roundtrip
+ok 469 - DNS MX record roundtrip
+  ---
+  duration_ms: 0.311634
+  type: 'test'
+  ...
+# Subtest: DNS TXT record roundtrip
+ok 470 - DNS TXT record roundtrip
+  ---
+  duration_ms: 0.500589
+  type: 'test'
+  ...
+# Subtest: reject malformed DNS
+ok 471 - reject malformed DNS
+  ---
+  duration_ms: 0.395529
+  type: 'test'
+  ...
+# Subtest: recursive DNS uses wire query and reply plus hierarchy events
+ok 472 - recursive DNS uses wire query and reply plus hierarchy events
+  ---
+  duration_ms: 21.611324
+  type: 'test'
+  ...
+# Subtest: iterative DNS sends three queries and referrals
+ok 473 - iterative DNS sends three queries and referrals
+  ---
+  duration_ms: 5.449002
+  type: 'test'
+  ...
+# Subtest: IPv6 DNS transport and AAAA result
+ok 474 - IPv6 DNS transport and AAAA result
+  ---
+  duration_ms: 2.648671
+  type: 'test'
+  ...
+# Subtest: DNS CNAME and address answer
+ok 475 - DNS CNAME and address answer
+  ---
+  duration_ms: 2.780132
+  type: 'test'
+  ...
+# Subtest: NXDOMAIN and NODATA distinct
+ok 476 - NXDOMAIN and NODATA distinct
+  ---
+  duration_ms: 2.52877
+  type: 'test'
+  ...
+# Subtest: DNS cache hit and expiration
+ok 477 - DNS cache hit and expiration
+  ---
+  duration_ms: 3.552829
+  type: 'test'
+  ...
+# Subtest: DNS offline timeout
+ok 478 - DNS offline timeout
+  ---
+  duration_ms: 0.870168
+  type: 'test'
+  ...
+# Subtest: DHCP BOOTP cookie and options
+ok 479 - DHCP BOOTP cookie and options
+  ---
+  duration_ms: 0.310524
+  type: 'test'
+  ...
+# Subtest: DORA traverses fabric and assigns address
+ok 480 - DORA traverses fabric and assigns address
+  ---
+  duration_ms: 4.69996
+  type: 'test'
+  ...
+# Subtest: DHCP pool excludes occupied static address
+ok 481 - DHCP pool excludes occupied static address
+  ---
+  duration_ms: 1.268128
+  type: 'test'
+  ...
+# Subtest: DHCP independent VLAN pools
+ok 482 - DHCP independent VLAN pools
+  ---
+  duration_ms: 8.050297
+  type: 'test'
+  ...
+# Subtest: DHCP renew extends lease and stale expiry ignored
+ok 483 - DHCP renew extends lease and stale expiry ignored
+  ---
+  duration_ms: 5.613286
+  type: 'test'
+  ...
+# Subtest: DHCP expiry restores baseline address
+ok 484 - DHCP expiry restores baseline address
+  ---
+  duration_ms: 3.967057
+  type: 'test'
+  ...
+# Subtest: NAT checksum recalculation UDP and TCP
+ok 485 - NAT checksum recalculation UDP and TCP
+  ---
+  duration_ms: 0.40768
+  type: 'test'
+  ...
+# Subtest: PAT live rewrite and reverse lookup
+ok 486 - PAT live rewrite and reverse lookup
+  ---
+  duration_ms: 2.170773
+  type: 'test'
+  ...
+# Subtest: PAT distinct ports for colliding private ports
+ok 487 - PAT distinct ports for colliding private ports
+  ---
+  duration_ms: 1.712671
+  type: 'test'
+  ...
+# Subtest: address-only NAT preserves ports and allocates distinct aliases
+ok 488 - address-only NAT preserves ports and allocates distinct aliases
+  ---
+  duration_ms: 2.951439
+  type: 'test'
+  ...
+# Subtest: NAT expiration
+ok 489 - NAT expiration
+  ---
+  duration_ms: 1.275951
+  type: 'test'
+  ...
+# Subtest: NAT disabled blocks request
+ok 490 - NAT disabled blocks request
+  ---
+  duration_ms: 0.659782
+  type: 'test'
+  ...
+# Subtest: inbound forwarding requires matching rule
+ok 491 - inbound forwarding requires matching rule
+  ---
+  duration_ms: 2.413205
+  type: 'test'
+  ...
+# Subtest: NTP calculates four timestamps and offset
+ok 492 - NTP calculates four timestamps and offset
+  ---
+  duration_ms: 1.359092
+  type: 'test'
+  ...
+# Subtest: service packet filters retain UDP compatibility
+ok 493 - service packet filters retain UDP compatibility
+  ---
+  duration_ms: 1.153783
+  type: 'test'
+  ...
+# Subtest: shared bottleneck actually queues service packets
+ok 494 - shared bottleneck actually queues service packets
+  ---
+  duration_ms: 1.686342
+  type: 'test'
+  ...
+# Subtest: TCP IPv4 serializes ports seq ack flags window and odd payload
+ok 495 - TCP IPv4 serializes ports seq ack flags window and odd payload
+  ---
+  duration_ms: 4.816848
+  type: 'test'
+  ...
+# Subtest: TCP IPv4 rejects corrupted payload and malformed header
+ok 496 - TCP IPv4 rejects corrupted payload and malformed header
+  ---
+  duration_ms: 3.227374
+  type: 'test'
+  ...
+# Subtest: TCP IPv4 full connection cross VLAN exact bytes
+ok 497 - TCP IPv4 full connection cross VLAN exact bytes
+  ---
+  duration_ms: 70.406064
+  type: 'test'
+  ...
+# Subtest: TCP IPv6 serializes ports seq ack flags window and odd payload
+ok 498 - TCP IPv6 serializes ports seq ack flags window and odd payload
+  ---
+  duration_ms: 0.209229
+  type: 'test'
+  ...
+# Subtest: TCP IPv6 rejects corrupted payload and malformed header
+ok 499 - TCP IPv6 rejects corrupted payload and malformed header
+  ---
+  duration_ms: 0.222273
+  type: 'test'
+  ...
+# Subtest: TCP IPv6 full connection cross VLAN exact bytes
+ok 500 - TCP IPv6 full connection cross VLAN exact bytes
+  ---
+  duration_ms: 29.573264
+  type: 'test'
+  ...
+# Subtest: known IPv4 TCP checksum independent arithmetic
+ok 501 - known IPv4 TCP checksum independent arithmetic
+  ---
+  duration_ms: 0.4813
+  type: 'test'
+  ...
+# Subtest: three way handshake and byte-based seq, SYN consumes one
+ok 502 - three way handshake and byte-based seq, SYN consumes one
+  ---
+  duration_ms: 15.899627
+  type: 'test'
+  ...
+# Subtest: FIN consumes one sequence and all close states visited
+ok 503 - FIN consumes one sequence and all close states visited
+  ---
+  duration_ms: 23.993717
+  type: 'test'
+  ...
+# Subtest: forced syn loss recovers via timeout
+ok 504 - forced syn loss recovers via timeout
+  ---
+  duration_ms: 21.484331
+  type: 'test'
+  ...
+# Subtest: forced data loss recovers via timeout
+ok 505 - forced data loss recovers via timeout
+  ---
+  duration_ms: 26.915527
+  type: 'test'
+  ...
+# Subtest: forced fin loss recovers via timeout
+ok 506 - forced fin loss recovers via timeout
+  ---
+  duration_ms: 24.790844
+  type: 'test'
+  ...
+# Subtest: lost ACK is handled by cumulative acknowledgments
+ok 507 - lost ACK is handled by cumulative acknowledgments
+  ---
+  duration_ms: 25.471941
+  type: 'test'
+  ...
+# Subtest: lost data induces out of order buffer and exact reassembly
+ok 508 - lost data induces out of order buffer and exact reassembly
+  ---
+  duration_ms: 27.124175
+  type: 'test'
+  ...
+# Subtest: zero window stops sends and resumes when application reads
+ok 509 - zero window stops sends and resumes when application reads
+  ---
+  duration_ms: 25.058194
+  type: 'test'
+  ...
+# Subtest: lost window update is recovered by persist probe
+ok 510 - lost window update is recovered by persist probe
+  ---
+  duration_ms: 30.050188
+  type: 'test'
+  ...
+# Subtest: small receive buffer below MSS still makes progress
+ok 511 - small receive buffer below MSS still makes progress
+  ---
+  duration_ms: 60.897716
+  type: 'test'
+  ...
+# Subtest: 100 percent loss aborts after bounded retry count
+ok 512 - 100 percent loss aborts after bounded retry count
+  ---
+  duration_ms: 1.108238
+  type: 'test'
+  ...
+# Subtest: unbound destination sends TCP reset
+ok 513 - unbound destination sends TCP reset
+  ---
+  duration_ms: 1.801533
+  type: 'test'
+  ...
+# Subtest: manual close after transfer
+ok 514 - manual close after transfer
+  ---
+  duration_ms: 19.306586
+  type: 'test'
+  ...
+# Subtest: two simultaneous sessions and UDP share virtual clock
+ok 515 - two simultaneous sessions and UDP share virtual clock
+  ---
+  duration_ms: 81.663977
+  type: 'test'
+  ...
+# Subtest: jitter out-of-order recovery deterministic
+ok 516 - jitter out-of-order recovery deterministic
+  ---
+  duration_ms: 112.386615
+  type: 'test'
+  ...
+# Subtest: initial and sampled RTO, backoff and Karn rule
+ok 517 - initial and sampled RTO, backoff and Karn rule
+  ---
+  duration_ms: 18.94378
+  type: 'test'
+  ...
+# Subtest: TCP analyzer fields and port-aware conversations PCAP
+ok 518 - TCP analyzer fields and port-aware conversations PCAP
+  ---
+  duration_ms: 26.106072
+  type: 'test'
+  ...
+# Subtest: TCP analyzer detects checksum error with valid FCS
+ok 519 - TCP analyzer detects checksum error with valid FCS
+  ---
+  duration_ms: 0.647588
+  type: 'test'
+  ...
+# Subtest: tuple conflicts and input bounds rejected
+ok 520 - tuple conflicts and input bounds rejected
+  ---
+  duration_ms: 1.35102
+  type: 'test'
+  ...
+# Subtest: TCP session abort cancels timers, in-flight frames cannot revive it
+ok 521 - TCP session abort cancels timers, in-flight frames cannot revive it
+  ---
+  duration_ms: 1.189976
+  type: 'test'
+  ...
+# Subtest: per device sessions and privilege modes
+ok 522 - per device sessions and privilege modes
+  ---
+  duration_ms: 27.968142
+  type: 'test'
+  ...
+# Subtest: show commands use live device data
+ok 523 - show commands use live device data
+  ---
+  duration_ms: 4.573461
+  type: 'test'
+  ...
+# Subtest: ping using virtual address, actual result and captured frames
+ok 524 - ping using virtual address, actual result and captured frames
+  ---
+  duration_ms: 21.987128
+  type: 'test'
+  ...
+# Subtest: IPv6 ping and traceroute are actual virtual probes
+ok 525 - IPv6 ping and traceroute are actual virtual probes
+  ---
+  duration_ms: 16.041681
+  type: 'test'
+  ...
+# Subtest: DNS query uses real resolver response
+ok 526 - DNS query uses real resolver response
+  ---
+  duration_ms: 7.173962
+  type: 'test'
+  ...
+# Subtest: external destinations and shell commands rejected
+ok 527 - external destinations and shell commands rejected
+  ---
+  duration_ms: 2.451522
+  type: 'test'
+  ...
+# Subtest: cable shutdown changes both ends and actual ping fails then recovers
+ok 528 - cable shutdown changes both ends and actual ping fails then recovers
+  ---
+  duration_ms: 4.512204
+  type: 'test'
+  ...
+# Subtest: power controls affect device state
+ok 529 - power controls affect device state
+  ---
+  duration_ms: 1.585999
+  type: 'test'
+  ...
+# Subtest: IPv4 mask parsing and validation
+ok 530 - IPv4 mask parsing and validation
+  ---
+  duration_ms: 9.92155
+  type: 'test'
+  ...
+# Subtest: invalid gateway and address rejected without mutation
+ok 531 - invalid gateway and address rejected without mutation
+  ---
+  duration_ms: 3.622994
+  type: 'test'
+  ...
+# Subtest: IPv6 address and custom gateway stored, actual wire uses address
+ok 532 - IPv6 address and custom gateway stored, actual wire uses address
+  ---
+  duration_ms: 8.70628
+  type: 'test'
+  ...
+# Subtest: router trunk logical IP selection
+ok 533 - router trunk logical IP selection
+  ---
+  duration_ms: 2.575325
+  type: 'test'
+  ...
+# Subtest: VLAN creation rename and trunk restriction
+ok 534 - VLAN creation rename and trunk restriction
+  ---
+  duration_ms: 2.90997
+  type: 'test'
+  ...
+# Subtest: switch access VLAN mismatch actually isolates host traffic
+ok 535 - switch access VLAN mismatch actually isolates host traffic
+  ---
+  duration_ms: 2.552419
+  type: 'test'
+  ...
+# Subtest: routing mode modifies authoritative engine
+ok 536 - routing mode modifies authoritative engine
+  ---
+  duration_ms: 5.046319
+  type: 'test'
+  ...
+# Subtest: static and default routes on custom adjacency
+ok 537 - static and default routes on custom adjacency
+  ---
+  duration_ms: 5.376827
+  type: 'test'
+  ...
+# Subtest: ACL commands actually prevent routed ping
+ok 538 - ACL commands actually prevent routed ping
+  ---
+  duration_ms: 7.033577
+  type: 'test'
+  ...
+# Subtest: save restore includes topology and shared ACL state
+ok 539 - save restore includes topology and shared ACL state
+  ---
+  duration_ms: 3.658532
+  type: 'test'
+  ...
+# Subtest: MAC tables and real ARP/NDP caches can be queried
+ok 540 - MAC tables and real ARP/NDP caches can be queried
+  ---
+  duration_ms: 10.258887
+  type: 'test'
+  ...
+# Subtest: command suggestions and history bounded
+ok 541 - command suggestions and history bounded
+  ---
+  duration_ms: 3.889094
+  type: 'test'
+  ...
+# Subtest: offline blank topology is safe and detects new device
+ok 542 - offline blank topology is safe and detects new device
+  ---
+  duration_ms: 2.138944
+  type: 'test'
+  ...
+# Subtest: invalid commands never mutate state
+ok 543 - invalid commands never mutate state
+  ---
+  duration_ms: 1.867555
+  type: 'test'
+  ...
+# Subtest: startup import validates topology and policy before replacing save
+ok 544 - startup import validates topology and policy before replacing save
+  ---
+  duration_ms: 4.105041
+  type: 'test'
+  ...
+# Subtest: UDP IPv4 round trip odd-length payload
+ok 545 - UDP IPv4 round trip odd-length payload
+  ---
+  duration_ms: 3.777017
+  type: 'test'
+  ...
+# Subtest: IPv4 UDP corrupted payload rejected
+ok 546 - IPv4 UDP corrupted payload rejected
+  ---
+  duration_ms: 2.480763
+  type: 'test'
+  ...
+# Subtest: IPv4 actual cross-VLAN UDP delivery
+ok 547 - IPv4 actual cross-VLAN UDP delivery
+  ---
+  duration_ms: 35.555698
+  type: 'test'
+  ...
+# Subtest: UDP IPv6 round trip odd-length payload
+ok 548 - UDP IPv6 round trip odd-length payload
+  ---
+  duration_ms: 0.335501
+  type: 'test'
+  ...
+# Subtest: IPv6 UDP corrupted payload rejected
+ok 549 - IPv6 UDP corrupted payload rejected
+  ---
+  duration_ms: 0.228109
+  type: 'test'
+  ...
+# Subtest: IPv6 actual cross-VLAN UDP delivery
+ok 550 - IPv6 actual cross-VLAN UDP delivery
+  ---
+  duration_ms: 9.051366
+  type: 'test'
+  ...
+# Subtest: UDP IPv4 known checksum from independent arithmetic
+ok 551 - UDP IPv4 known checksum from independent arithmetic
+  ---
+  duration_ms: 0.294987
+  type: 'test'
+  ...
+# Subtest: invalid port and payload rejected
+ok 552 - invalid port and payload rejected
+  ---
+  duration_ms: 0.208153
+  type: 'test'
+  ...
+# Subtest: UDP IPv6 zero checksum forbidden
+ok 553 - UDP IPv6 zero checksum forbidden
+  ---
+  duration_ms: 0.914139
+  type: 'test'
+  ...
+# Subtest: UDP IPv4 zero checksum accepted
+ok 554 - UDP IPv4 zero checksum accepted
+  ---
+  duration_ms: 0.751789
+  type: 'test'
+  ...
+# Subtest: invalid UDP length rejected
+ok 555 - invalid UDP length rejected
+  ---
+  duration_ms: 0.372817
+  type: 'test'
+  ...
+# Subtest: bind duplicate rejected and family separate
+ok 556 - bind duplicate rejected and family separate
+  ---
+  duration_ms: 0.524116
+  type: 'test'
+  ...
+# Subtest: multiplex two ports plus IPv6
+ok 557 - multiplex two ports plus IPv6
+  ---
+  duration_ms: 24.468786
+  type: 'test'
+  ...
+# Subtest: unbound destination reported
+ok 558 - unbound destination reported
+  ---
+  duration_ms: 6.254298
+  type: 'test'
+  ...
+# Subtest: full buffer drops without transport retry
+ok 559 - full buffer drops without transport retry
+  ---
+  duration_ms: 12.11636
+  type: 'test'
+  ...
+# Subtest: configure buffer safely
+ok 560 - configure buffer safely
+  ---
+  duration_ms: 0.883264
+  type: 'test'
+  ...
+# Subtest: loss 100 percent never arrives
+ok 561 - loss 100 percent never arrives
+  ---
+  duration_ms: 0.83288
+  type: 'test'
+  ...
+# Subtest: seeded impairment repeatable
+ok 562 - seeded impairment repeatable
+  ---
+  duration_ms: 72.917852
+  type: 'test'
+  ...
+# Subtest: added delay increases path transit
+ok 563 - added delay increases path transit
+  ---
+  duration_ms: 23.092259
+  type: 'test'
+  ...
+# Subtest: jitter affects order and transit variation
+ok 564 - jitter affects order and transit variation
+  ---
+  duration_ms: 63.380177
+  type: 'test'
+  ...
+# Subtest: stop cancels future sends only
+ok 565 - stop cancels future sends only
+  ---
+  duration_ms: 1.776474
+  type: 'test'
+  ...
+# Subtest: closing socket discards queued data
+ok 566 - closing socket discards queued data
+  ---
+  duration_ms: 1.997884
+  type: 'test'
+  ...
+# Subtest: VLAN gateway disabled stops cross-VLAN but same VLAN works
+ok 567 - VLAN gateway disabled stops cross-VLAN but same VLAN works
+  ---
+  duration_ms: 5.853746
+  type: 'test'
+  ...
+# Subtest: capture UDP filter includes ports and checksums
+ok 568 - capture UDP filter includes ports and checksums
+  ---
+  duration_ms: 13.270669
+  type: 'test'
+  ...
+# Subtest: conversation keys distinguish UDP ports
+ok 569 - conversation keys distinguish UDP ports
+  ---
+  duration_ms: 17.319123
+  type: 'test'
+  ...
+# Subtest: dissector detects bad UDP with valid Ethernet FCS
+ok 570 - dissector detects bad UDP with valid Ethernet FCS
+  ---
+  duration_ms: 0.331086
+  type: 'test'
+  ...
+# Subtest: bounded flow size and settings
+ok 571 - bounded flow size and settings
+  ---
+  duration_ms: 0.535042
+  type: 'test'
+  ...
+# Subtest: router forwards bad UDP checksum without acting as a transport endpoint
+ok 572 - router forwards bad UDP checksum without acting as a transport endpoint
+  ---
+  duration_ms: 1.534867
+  type: 'test'
+  ...
+# Subtest: reference free space loss at 1m and 2.4 GHz
+ok 573 - reference free space loss at 1m and 2.4 GHz
+  ---
+  duration_ms: 1.084383
+  type: 'test'
+  ...
+# Subtest: distance doubling gives 6dB free space loss
+ok 574 - distance doubling gives 6dB free space loss
+  ---
+  duration_ms: 0.124892
+  type: 'test'
+  ...
+# Subtest: 5GHz greater free space loss
+ok 575 - 5GHz greater free space loss
+  ---
+  duration_ms: 0.17931
+  type: 'test'
+  ...
+# Subtest: wall intersection adds exact dB
+ok 576 - wall intersection adds exact dB
+  ---
+  duration_ms: 0.220296
+  type: 'test'
+  ...
+# Subtest: channel overlap
+ok 577 - channel overlap
+  ---
+  duration_ms: 0.110179
+  type: 'test'
+  ...
+# Subtest: interference reduces SINR and rate
+ok 578 - interference reduces SINR and rate
+  ---
+  duration_ms: 0.329045
+  type: 'test'
+  ...
+# Subtest: noise and sensitivity cause outage
+ok 579 - noise and sensitivity cause outage
+  ---
+  duration_ms: 0.116452
+  type: 'test'
+  ...
+# Subtest: initial coverage and baseline disabled
+ok 580 - initial coverage and baseline disabled
+  ---
+  duration_ms: 30.040609
+  type: 'test'
+  ...
+# Subtest: moving client across floor changes association
+ok 581 - moving client across floor changes association
+  ---
+  duration_ms: 2.229102
+  type: 'test'
+  ...
+# Subtest: scheduled movement obeys clock
+ok 582 - scheduled movement obeys clock
+  ---
+  duration_ms: 4.178392
+  type: 'test'
+  ...
+# Subtest: AP power-off reassociation or outage
+ok 583 - AP power-off reassociation or outage
+  ---
+  duration_ms: 1.726938
+  type: 'test'
+  ...
+# Subtest: channel configuration validated atomically
+ok 584 - channel configuration validated atomically
+  ---
+  duration_ms: 1.681584
+  type: 'test'
+  ...
+# Subtest: add AP bounded
+ok 585 - add AP bounded
+  ---
+  duration_ms: 1.935556
+  type: 'test'
+  ...
+# Subtest: configuration bounds
+ok 586 - configuration bounds
+  ---
+  duration_ms: 0.595575
+  type: 'test'
+  ...
+# Subtest: hidden stations collide on same AP
+ok 587 - hidden stations collide on same AP
+  ---
+  duration_ms: 1.809493
+  type: 'test'
+  ...
+# Subtest: carrier sensing defers overlapping transmission
+ok 588 - carrier sensing defers overlapping transmission
+  ---
+  duration_ms: 6.97062
+  type: 'test'
+  ...
+# Subtest: unassociated radio drops and records capture
+ok 589 - unassociated radio drops and records capture
+  ---
+  duration_ms: 4.949493
+  type: 'test'
+  ...
+# Subtest: actual UDP delivered over wireless with checksums
+ok 590 - actual UDP delivered over wireless with checksums
+  ---
+  duration_ms: 19.313979
+  type: 'test'
+  ...
+# Subtest: actual IPv6 TCP exact byte reassembly over wireless
+ok 591 - actual IPv6 TCP exact byte reassembly over wireless
+  ---
+  duration_ms: 28.472367
+  type: 'test'
+  ...
+# Subtest: wireless rate changes actual serialization duration
+ok 592 - wireless rate changes actual serialization duration
+  ---
+  duration_ms: 0.70348
+  type: 'test'
+  ...
+# Subtest: QoS rate cap preserved on radio link
+ok 593 - QoS rate cap preserved on radio link
+  ---
+  duration_ms: 0.746028
+  type: 'test'
+  ...
+# Subtest: seeded radio outcomes deterministic
+ok 594 - seeded radio outcomes deterministic
+  ---
+  duration_ms: 11.778249
+  type: 'test'
+  ...
+1..594
+# tests 594
+# suites 0
+# pass 594
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5055.789432

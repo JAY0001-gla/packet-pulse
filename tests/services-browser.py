@@ -1,0 +1,26 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1]; SHOTS=ROOT.parent/'packet-pulse-neon-shots'; html=(ROOT/'standalone.html').read_text(); checks=0
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']); page=b.new_page(viewport={'width':1440,'height':900}); errors=[]; requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url) if r.url.startswith(('http:','https:')) else None);page.set_content(html);page.wait_for_function('window.lab && lab.services');
+ def check(c,n):
+  global checks
+  assert c,n
+  checks+=1;print('PASS',n,flush=True)
+ def click(s):page.locator(s).first.click(timeout=5000)
+ def val(s):return page.evaluate(s)
+ def text(s):return page.locator(s).inner_text()
+ def fill(i,v):page.locator('#'+i).fill(str(v))
+ def select(i,v):page.locator('#'+i).select_option(str(v))
+ def shot(n):
+  page.evaluate('window.scrollTo(0,0); document.querySelector(".sv-controls>.pad").scrollTop=0');page.screenshot(path=str(SHOTS/f'17-{n}.png'),animations='disabled')
+ def mode(m):click(f'[data-sv-mode="{m}"]')
+ def finish():click('#svFinish')
+ def reset():click('#reset')
+ def last():return val('[...lab.services.values()].at(-1).status')
+ click('[data-view=services]');check(page.locator('#services').is_visible(),'service workspace opens');check(page.locator('[data-sv-mode]').count()==4,'four service modes');
+ click('#svResolve');check(val('lab.services.size')==1,'query launched');page.wait_for_timeout(110);click('#play');shot('dns-flight');finish();check(last()=='resolved','recursive DNS resolved');check('10.0.20.22' in text('#svInspect'),'DNS result visible');check('ROOT' in text('#svTrace'),'hierarchy events visible');check('30' in text('#svTable'),'record TTL visible');check('5.' in text('#clock') or float(text('#clock').split()[0])>=5,'manual time refresh');shot('dns-resolution');
+ click('#svResolve');finish();check('CACHE' in text('#svTrace'),'cache hit');shot('dns-cache');click('#svFlush');check(val('lab.dnsCache.size')==0,'flush cache');select('svRecursive','iterative');click('#svResolve');finish();check(val('[...lab.services.values()].at(-1).roots.length')==6,'iterative referrals');shot('dns-iterative');
+ select('svRecursive','recursive');select('svFamily','6');select('svType','AAAA');click('#svResolve');finish();check(last()=='resolved','IPv6 DNS');check('2001:db8' in text('#svInspect'),'AAAA shown');click('#svTrace [data-sv-root]');check(page.locator('#analyzer').is_visible(),'DNS trace opens analyzer');check(page.locator('#anProto').input_value()=='DNS','DNS protocol filter');shot('dns-analyzer');click('[data-view=services]');
+ fill('svDomain','missing.test');select('svType','A');click('#svResolve');finish();check(last()=='NXDOMAIN','NXDOMAIN');page.locator('#svDnsOnline').uncheck();click('#svResolve');click('#svAdvance30');check(last()=='timeout','offline timeout');page.locator('#svDnsOnline').check();reset();mode('DHCP');click('#svDiscover');finish();check(last()=='bound','DORA completed');check(val('lab.nodes.A.n')==100,'address assigned');check(page.locator('.sv-pool .leased').count()==1,'lease cell highlighted');shot('dhcp-bound');click('#svRenew');finish();check(last()=='bound','lease renewal');click('#svAdvance30');check(val('lab.leases.size')==0,'lease expiration');check(val('lab.nodes.A.n')==11,'baseline address restored');click('#svExhaust');finish();check(last()=='pool exhausted','address exhaustion');shot('dhcp-exhaustion');reset();mode('NAT');click('#svNatRun');finish();check(last()=='translated','PAT round trip');check('40000' in text('#svTable'),'mapping table visible');shot('nat-pat');select('svInside','B');click('#svNatRun');finish();check(val('lab.natTable.size')==2,'two PAT mappings');shot('nat-multiple');click('#svForward');click('#svInbound');finish();check(last()=='translated','port forwarding');check('8080' in text('#svTable'),'port forwarding rule visible');shot('nat-forward');click('#svNatClear');check(val('lab.natTable.size')==0,'clear mappings');select('svNatMode','nat');select('svInside','A');click('#svNatRun');finish();select('svInside','B');click('#svNatRun');finish();check(val('new Set([...lab.natTable.values()].map(m=>m.alias)).size')==2,'address-only NAT assigns different addresses');check(val('[...lab.natTable.values()].every(m=>m.internal===m.external)'),'address-only NAT preserves port');shot('nat-address-pool');mode('NTP');click('#svSync');finish();check(last()=='synchronized','NTP exchange');check('ESTIMATED CORRECTION' in text('#svTable'),'offset displayed');shot('ntp-clock');click('#svCorrect');check(abs(val('lab.ntpOffset'))<20,'apply clock correction');click('#svSync');finish();check(abs(val('[...lab.services.values()].at(-1).result.offset'))<25,'corrected clock exchange');
+ page.set_viewport_size({'width':390,'height':844});page.evaluate('window.scrollTo(0,0)');check(val('document.documentElement.scrollWidth<=innerWidth+1'),'mobile width');shot('mobile');check(not errors,'no page errors');check(not requests,'no external HTTP requests');print(f'{checks} browser checks passed',flush=True);b.close()

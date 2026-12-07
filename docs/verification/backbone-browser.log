@@ -1,0 +1,30 @@
+PASS Mission Control entry
+PASS initial AS path
+PASS nine selectable adjacencies
+PASS primary path interrupted
+PASS alternate path converged
+PASS advertisement trace
+PASS primary restored
+PASS local preference applied
+PASS fabric bridge attached
+PASS real ping through profile
+PASS real wire telemetry
+PASS open packet analyzer
+PASS detach bridge
+PASS selectable spines, leaves, servers and links
+PASS workload created
+PASS workload delivered
+PASS round robin balances six servers
+PASS spine failure
+PASS surviving ECMP path
+PASS cache miss delivered
+PASS first request miss
+PASS repeat request hit
+PASS cache hit faster
+PASS alternate anycast edge
+PASS request served by alternate edge
+PASS return to Mission Control
+PASS mobile width
+PASS no runtime exceptions []
+PASS no external requests
+TOTAL 29

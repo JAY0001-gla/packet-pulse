@@ -1,0 +1,32 @@
+PASS default RSTP mode
+PASS root displayed
+PASS learning action creates FDB
+PASS FDB visible in inspector
+PASS broadcast schedules real frame
+PASS single step advances
+PASS drain processes pending events
+PASS VLAN isolation
+PASS IPv4 inter-VLAN echo
+PASS route event recorded
+PASS IPv6 inter-VLAN echo
+PASS tagged frame lens
+PASS field selection selects real byte
+PASS byte inspection
+PASS tree view
+PASS root election via inspector
+PASS STP transition discards before learning
+PASS step reveals learning state
+PASS backup path forwarding
+PASS trunk configuration applied
+PASS VLAN creation
+PASS host VLAN membership changes
+PASS live broadcast storm
+PASS recover enables blocking
+PASS disabled router blocks cross-VLAN IP
+PASS aggregation toggle
+PASS interactive cable failure
+PASS wire corruption rejected
+PASS no page exceptions: []
+PASS no external HTTP requests
+PASS mobile no horizontal overflow
+31 browser checks passed

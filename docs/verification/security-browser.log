@@ -1,0 +1,26 @@
+PASS Mission Control entry
+PASS default bypass
+PASS isolation preset
+PASS actual ping denied
+PASS decision telemetry
+PASS open dropped root in analyzer
+PASS DMZ preset rules
+PASS TCP actual bytes through DMZ
+PASS tracked handshake
+PASS custom rule added
+PASS rule order updated
+PASS delete rule
+PASS IDS alert from real UDP
+PASS IDS permits data
+PASS synthetic binding audits
+PASS IPS actual drop
+PASS insecure browser safely refuses encryption
+PASS exact authenticated plaintext with test-only AES-GCM bridge
+PASS damaged ciphertext rejected with test-only bridge
+PASS three-zone DMZ creates real host and policy
+PASS actual TCP delivery to new DMZ service
+PASS return to shared Mission Control
+PASS mobile viewport width
+PASS no runtime errors []
+PASS no external HTTP requests
+TOTAL 25

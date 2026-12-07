@@ -1,0 +1,38 @@
+PASS UDP workspace
+PASS default receiver bindings
+PASS empty experiment
+PASS three concurrent streams
+PASS three visible timelines
+PASS actual in-flight wire traffic
+PASS actual receiver state
+PASS pause freezes virtual clock
+PASS all generated datagrams
+PASS all consumed on baseline
+PASS run to idle drains events
+PASS datagram detail selection
+PASS packet analyzer bridge
+PASS UDP display filter
+PASS selected causal root
+PASS actual UDP frame capture
+PASS decoded UDP header
+PASS OSI starts physical
+PASS OSI UDP transport stage
+PASS preserve simulation across views
+PASS reset streams
+PASS reset default sockets
+PASS live impairment controls
+PASS loss measured
+PASS transit variation measured
+PASS failed datagrams visible
+PASS bind custom port
+PASS receive overflow
+PASS overflow visible
+PASS update receiver buffer
+PASS close custom binding
+PASS closed port observable
+PASS general UDP analyzer filter
+PASS general capture clears prior root
+PASS no page errors []
+PASS no external HTTP requests
+PASS mobile width
+37 browser checks passed

@@ -1,0 +1,50 @@
+PASS workspace visible
+PASS old workspace hidden
+PASS baseline bypass
+PASS rate units
+PASS simultaneous TCP and UDP workload
+PASS Reno enabled
+PASS initial/growing congestion window
+PASS rate applied to engine
+PASS both directions present
+PASS real chart rendered
+PASS propagation visualization
+PASS session selection
+PASS direction controls
+PASS direction changes propagation
+PASS live finite queue cells
+PASS queued packet inspection
+PASS queue stats
+PASS pause freezes authoritative time
+PASS Reno session completed
+PASS exact reassembly
+PASS fast retransmit
+PASS Reno fast recovery
+PASS congestion avoidance
+PASS captured both transports
+PASS comparison visible
+PASS both algorithms displayed
+PASS both recover exact bytes
+PASS comparison isolated
+PASS return to live mode
+PASS priority and shaping applied
+PASS Tahoe enabled
+PASS actual queue overflow
+PASS finite capacity enforced
+PASS shaping visible
+PASS priority served UDP
+PASS TCP contends on same queue
+PASS disable bottleneck after drain
+PASS second TCP connection
+PASS two live graphs selectable
+PASS connection selection works
+PASS competing flows complete
+PASS weighted scheduler configured
+PASS analyzer still available
+PASS workspace switching preserves state
+PASS desktop no horizontal overflow
+PASS desktop height compact
+PASS mobile no horizontal overflow
+PASS no page errors []
+PASS no external HTTP requests
+49 browser checks passed

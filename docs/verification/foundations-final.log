@@ -1,0 +1,32 @@
+PASS foundations visible
+PASS legacy workspace hidden
+PASS waveform rendered
+PASS bit changes waveform
+PASS encoding changes
+PASS modulation constellation
+PASS Hamming single correction
+PASS Hamming double detection
+PASS frame bridge opens analyzer
+PASS real CRC rejection
+PASS IPv4 subnet
+PASS IPv6 editable bits
+PASS route cost
+PASS failure recalculation
+PASS new live host
+PASS ARP resolution
+PASS new host actual ping
+PASS real ARP capture
+PASS learned live route
+PASS multi-router IPv4 delivery
+PASS alternate live route
+PASS multi-router IPv6 recovery
+PASS routed probe opens analyzer
+PASS wireless retained
+PASS new host preserved across views
+PASS FDM recovery
+PASS medium timeline
+PASS ARQ transfer
+PASS mobile width
+PASS no page errors: []
+PASS no external HTTP
+TOTAL 31

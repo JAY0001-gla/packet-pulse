@@ -1,0 +1,49 @@
+PASS wireless workspace opens
+PASS legacy workspace hidden
+PASS four associated stations
+PASS radio disabled by default
+PASS actual calculated heatmap
+PASS SINR heatmap differs
+PASS rate legend
+PASS heatmap off
+PASS AP configuration visible
+PASS 5 GHz band switches channels
+PASS channel configurable
+PASS transmit power changes
+PASS channel load changes
+PASS radio power toggle
+PASS two spectrum band plots
+PASS cochannel overlap matrix
+PASS nonoverlap reflected
+PASS add access point
+PASS four AP maximum
+PASS manual position triggers roaming
+PASS roam counter
+PASS pointer drag moves station
+PASS wall attenuation adjustable
+PASS path loss exponent adjustable
+PASS noise floor adjustable
+PASS scheduled walk reaches destination
+PASS scheduled mobility changes association
+PASS live UDP emits radio frames
+PASS UDP sends configured workload
+PASS UDP arrives through overlay
+PASS radio frame conservation after drain
+PASS airtime records visible
+PASS TCP connection created
+PASS TCP exact payload length over wireless
+PASS TCP congestion engine active
+PASS hidden terminals lose both frames
+PASS collision state on both transmissions
+PASS collision events visible in airtime
+PASS radio capture opens Packet Analyzer
+PASS actual capture contains radio drop reason
+PASS unassociated station cannot ping
+PASS outage recorded
+PASS application workspace remains accessible
+PASS radio remains enabled across workspaces
+PASS wireless state preserved
+PASS mobile horizontal width
+PASS no browser exceptions: []
+PASS no external HTTP requests
+48 browser checks passed

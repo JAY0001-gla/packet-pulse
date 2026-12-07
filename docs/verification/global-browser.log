@@ -1,0 +1,30 @@
+PASS Mission Control entry opens global lab
+PASS initial serving cell
+PASS calculated coverage cells
+PASS pointer moves UE and causes handover
+PASS handover counter
+PASS scheduled drive ends at destination
+PASS reuse control
+PASS generation control
+PASS disable tower
+PASS initial satellite visibility
+PASS GEO preset
+PASS MEO preset
+PASS LEO preset
+PASS orbital motion with virtual clock
+PASS far-side satellite unavailable
+PASS satellite outage drops real ping
+PASS actual dropped frame tracked
+PASS analyzer opens real dropped frames
+PASS visible satellite real ping
+PASS calculated transatlantic path
+PASS 12 actual UDP datagrams consumed
+PASS actual TCP stream delivered
+PASS TCP profile wire telemetry
+PASS comparison renders four calculations
+PASS comparison cannot attach ambiguous profile
+PASS return to Mission Control
+PASS mobile width
+PASS no runtime exceptions []
+PASS no external requests
+TOTAL 29

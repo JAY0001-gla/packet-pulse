@@ -1,0 +1,19 @@
+PASS custom DNS resolver configured
+PASS custom DNS resolves real request
+PASS correct resolver endpoint
+PASS custom DHCP lease bound
+PASS custom address assigned
+PASS correct DHCP server
+PASS custom pool lease displayed
+PASS custom renewal
+PASS custom lease expires
+PASS custom NTP sync
+PASS correct NTP server
+PASS IPv6 actual ICMP PTB
+PASS path MTU report displayed
+PASS ICMP error opens analyzer
+PASS captured error reports MTU
+PASS smaller request succeeds
+PASS no runtime errors []
+PASS no external requests
+TOTAL 18

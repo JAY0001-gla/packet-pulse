@@ -1,0 +1,40 @@
+PASS service workspace opens
+PASS four service modes
+PASS query launched
+PASS recursive DNS resolved
+PASS DNS result visible
+PASS hierarchy events visible
+PASS record TTL visible
+PASS manual time refresh
+PASS cache hit
+PASS flush cache
+PASS iterative referrals
+PASS IPv6 DNS
+PASS AAAA shown
+PASS DNS trace opens analyzer
+PASS DNS protocol filter
+PASS NXDOMAIN
+PASS offline timeout
+PASS DORA completed
+PASS address assigned
+PASS lease cell highlighted
+PASS lease renewal
+PASS lease expiration
+PASS baseline address restored
+PASS address exhaustion
+PASS PAT round trip
+PASS mapping table visible
+PASS two PAT mappings
+PASS port forwarding
+PASS port forwarding rule visible
+PASS clear mappings
+PASS address-only NAT assigns different addresses
+PASS address-only NAT preserves port
+PASS NTP exchange
+PASS offset displayed
+PASS apply clock correction
+PASS corrected clock exchange
+PASS mobile width
+PASS no page errors
+PASS no external HTTP requests
+39 browser checks passed

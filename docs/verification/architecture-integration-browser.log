@@ -1,0 +1,20 @@
+PASS custom multi-router network exists
+PASS three-hop returned traceroute
+PASS custom topology renders fabric
+PASS custom topology renders tree
+PASS custom topology renders wire
+PASS custom topology renders analyzer
+PASS custom topology renders udp
+PASS custom topology renders tcp
+PASS custom topology renders performance
+PASS custom topology renders services
+PASS custom topology renders applications
+PASS custom topology renders wireless
+PASS custom topology renders foundations
+PASS new bottleneck selectable
+PASS new DNS client selectable
+PASS actual custom-network file transfer from UI
+PASS exact received file bytes
+PASS no runtime errors
+PASS no external requests
+TOTAL 19

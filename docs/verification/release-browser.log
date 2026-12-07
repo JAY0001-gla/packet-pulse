@@ -1,0 +1,34 @@
+PASS Release title and author
+PASS Release metadata
+PASS Idle simulator schedules no recurring animation frames
+PASS Actual packet delivered with strict standalone CSP
+PASS Paused playback cancels animation loop
+PASS All 23 workspaces indexed
+PASS Keyboard closes modal
+PASS Blank project can be created
+PASS Blank topology navigation: home
+PASS Blank topology navigation: fabric
+PASS Blank topology navigation: tree
+PASS Blank topology navigation: wire
+PASS Blank topology navigation: analyzer
+PASS Blank topology navigation: udp
+PASS Blank topology navigation: tcp
+PASS Blank topology navigation: performance
+PASS Blank topology navigation: services
+PASS Blank topology navigation: applications
+PASS Blank topology navigation: wireless
+PASS Blank topology navigation: foundations
+PASS Blank topology navigation: architecture
+PASS Blank topology navigation: global
+PASS Blank topology navigation: security
+PASS Blank topology navigation: backbone
+PASS Blank topology navigation: cloud
+PASS Blank topology navigation: iot
+PASS Blank topology navigation: noc
+PASS Blank topology navigation: terminal
+PASS Blank topology navigation: journey
+PASS Blank topology navigation: learning
+PASS Mobile width
+PASS No runtime exceptions
+PASS No external HTTP requests
+TOTAL 33

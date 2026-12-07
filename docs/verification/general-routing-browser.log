@@ -1,0 +1,25 @@
+PASS routing workspace opens
+PASS workbench hidden
+PASS atomic demo topology
+PASS starts convergence
+PASS manual event step
+PASS converged
+PASS primary next hop
+PASS real ping through learned route
+PASS actual capture accessible
+PASS failure schedules new rounds
+PASS backup path
+PASS backup real ping
+PASS restored path
+PASS RIP selection
+PASS actual hop metric
+PASS adjustable update controls
+PASS matrix selects destination
+PASS static route applies
+PASS static route removed
+PASS IPv6 actual forwarding
+PASS desktop width
+PASS mobile width
+PASS no runtime errors []
+PASS no network requests
+TOTAL 24

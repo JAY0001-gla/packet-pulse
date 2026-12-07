@@ -1,0 +1,30 @@
+PASS workbench visible
+PASS legacy workspace hidden
+PASS canvas placement
+PASS switch placement
+PASS cables patched
+PASS undo cable
+PASS redo cable
+PASS new host real routed ping
+PASS probe opens shared analyzer
+PASS live address edit
+PASS link settings applied
+PASS link loss affects traffic
+PASS JSON export
+PASS delete custom host
+PASS import restores topology
+PASS neighbor resolution toggle
+PASS fragmentation toggle
+PASS IPv6 traceroute destination reached
+PASS actual router hop returned
+PASS NDP captured
+PASS trace rows clickable
+PASS trace opens shared capture
+PASS custom endpoint available in UDP
+PASS custom endpoint available in TCP
+PASS custom endpoint available in applications
+PASS zoom changes viewport
+PASS mobile width
+PASS no page errors []
+PASS no HTTP requests
+TOTAL 29

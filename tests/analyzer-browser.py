@@ -1,0 +1,34 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+import struct
+ROOT=Path(__file__).resolve().parents[1]; SHOTS=ROOT.parent/'packet-pulse-neon-shots';html=(ROOT/'standalone.html').read_text();checks=0
+with sync_playwright() as p:
+ browser=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=browser.new_page(viewport={'width':1440,'height':900},accept_downloads=True);errors=[];requests=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url) if r.url.startswith(('http:','https:')) else None)
+ page.set_content(html);page.wait_for_function('window.lab && lab.capture');
+ def check(c,n):
+  global checks
+  assert c,n
+  checks+=1;print('PASS',n,flush=True)
+ def click(s):page.locator(s).first.click(timeout=3000)
+ def val(s):return page.evaluate(s)
+ def text(s):return page.locator(s).inner_text()
+ def shot(name):
+  page.locator('.an-controls .pad').evaluate('(e)=>e.scrollTop=0');page.locator('#anInspector').evaluate('(e)=>e.scrollTop=0');page.screenshot(path=str(SHOTS/f'13-{name}.png'),animations='disabled')
+ click('[data-view=analyzer]');check(page.locator('#analyzer').is_visible(),'new analyzer view');check('No frames' in text('#anMainContent'),'empty capture state')
+ click('#anDemo');click('#anDrain');check(val('lab.capture.records.length')>20,'actual mixed traffic capture');check(val('lab.count.replies')==2,'two actual ping replies');check(page.locator('.an-table tbody tr').count()==val('lab.capture.records.length'),'live table matches capture');check(text('#clock')==val('(lab.time/1000).toFixed(3)+" s"'),'shared clock updated');shot('capture')
+ page.locator('#anProto').select_option('ICMPv6');check(val('Array.from(document.querySelectorAll(".an-table tbody tr")).every(x=>x.textContent.includes("ICMPv6"))'),'IPv6 protocol filter');page.locator('#anLink').select_option('R1');check(val('Array.from(document.querySelectorAll(".an-table tbody tr")).every(x=>x.children[2].textContent.includes("R1"))'),'combined link filter');page.locator('#anVlan').fill('20');check(val('Array.from(document.querySelectorAll(".an-table tbody tr")).every(x=>x.children[5].textContent==="20")'),'combined VLAN filter');click('#anClearFilters');check(page.locator('.an-table tbody tr').count()==val('lab.capture.records.length'),'reset filters')
+ page.locator('#anSearch').fill('impossibleZZ');check('No frames' in text('#anMainContent'),'search empty');click('#anClearFilters');click('#anSort');check(val('Number(document.querySelector(".an-table tbody tr td:nth-child(2)").textContent)')==val('lab.capture.records[0].time'),'sort oldest first');click('#anSort')
+ rid=val('lab.capture.records.find(r=>r.from==="R"&&r.decoded.ip?.family===4).id');click(f'[data-an-record="{rid}"]');check('ICMP' in text('#anByteTitle'),'select actual routed frame');check('R' in text('#anInspector'),'linked inspector');click('[data-an-field="1"]');check('BYTE 12' in text('.an-bitstrip'),'select tag bytes');click('[data-an-byte="15"]');check('BYTE 15' in text('.an-bitstrip'),'select byte');click('[data-an-bit="7"]');check('BIT 0' in text('.an-bitstrip'),'inspect individual bit');shot('tagged-byte')
+ click('#anFollow');check('Following root' in text('#anConstraint'),'root filter');check(val('new Set([...document.querySelectorAll(".an-table tbody tr")].map(t=>lab.capture.records.find(r=>r.id===Number(t.dataset.anRecord)).root)).size')==1,'root scope consistent');click('#anUnfollow');click('#anOSI');check('Physical layer' in text('.an-osi-top'),'receiver scan starts physical');click('[data-an-step="1"]');check('Data link layer' in text('.an-osi-top'),'step to link layer');click('[data-an-step="1"]');check('Network layer' in text('.an-osi-top'),'step to network layer');check(page.locator('.an-change.changed').count()>=3,'actual routed header changes');shot('osi-decode');click('[data-an-direction]');check('Network layer' in text('.an-osi-top'),'sender starts network layer');click('[data-an-step="1"]');check('Data link layer' in text('.an-osi-top'),'sender encapsulation');shot('osi-encode');click('[data-an-auto]');page.wait_for_function('document.querySelector(".an-osi-top").textContent.includes("Physical layer")',timeout=4000);check(True,'automatic scan')
+ click('#anFlows');check(page.locator('.an-flow').count()>=3,'conversation grouping');shot('conversations');click('[data-an-conv]');check('Conversation selected' in text('#anConstraint'),'conversation drilldown');click('#anClearFilters');
+ with page.expect_download() as d:click('#anPcap')
+ data=Path(d.value.path()).read_bytes();check(data[:4]==b'\xd4\xc3\xb2\xa1' and struct.unpack_from('<I',data,20)[0]==1,'download PCAP global header');
+ with page.expect_download() as d:click('#anCsv')
+ check(Path(d.value.path()).read_text().startswith('id,time_ms,root,parent'),'download CSV');
+ with page.expect_download() as d:click('#anJson')
+ import json
+ check(len(json.loads(Path(d.value.path()).read_text())['records'])==val('lab.capture.records.length'),'download full capture JSON')
+ old=val('lab.capture.records.length');click('#anToggle');click('#anPing4');click('#anDrain');check(val('lab.capture.records.length')==old and val('lab.count.replies')==3,'capture pause independent of simulation');click('#anToggle');click('#anBad');click('#anDrain');page.locator('#anProto').select_option('invalid');check(page.locator('.an-table tbody tr').count()==1,'FCS error filter');click('.an-table tbody tr');check('FCS invalid' in text('#anInspector'),'invalid FCS inspector');shot('corrupt-frame');click('#anClearFilters')
+ click('#anClear');check(val('lab.capture.records.length')==0,'clear capture');page.locator('#anScope').select_option('R1');click('#anPing6');click('#anDrain');check(val('lab.capture.records.length>0 && lab.capture.records.every(r=>r.link==="R1")'),'capture interface scope');t=val('lab.time');click('[data-view=fabric]');check(page.locator('#diagram svg').is_visible(),'return fabric');click('[data-view=analyzer]');check(val('lab.time')==t,'view switching preserves clock');check(val('lab.capture.records.length')>0,'view switching preserves capture');click('#reset');check(val('lab.capture.records.length')==0,'reset clears capture');check(val('lab.capture.scope')=='all','reset restores scope');check(not errors,'no browser exceptions '+str(errors));check(not requests,'no external HTTP requests');
+ mobile=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);mobile.set_content(html);mobile.wait_for_function('window.lab');mobile.click('[data-view=analyzer]');mobile.click('#anDemo');mobile.click('#anDrain');check(mobile.evaluate('document.documentElement.scrollWidth<=innerWidth'),'mobile width');mobile.screenshot(path=str(SHOTS/'13-mobile.png'),full_page=True,animations='disabled');browser.close()
+print(f'{checks} browser checks passed')

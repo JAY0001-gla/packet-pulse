@@ -1,0 +1,39 @@
+PASS Mission Control opens console
+PASS Eight actual devices
+PASS Nine actual cables
+PASS Host prompt
+PASS Real interface output
+PASS IPv4 output
+PASS Actual ping reply
+PASS Probe engine result
+PASS Diagnostic packet analyzer
+PASS Trace output
+PASS Real DNS result
+PASS History up
+PASS Tab completion
+PASS Configuration mode
+PASS Physical port opens interface mode
+PASS Actual cable disabled
+PASS Ping fails when cable down
+PASS Link repair restores traffic
+PASS IPv4 configuration applied
+PASS Invalid address rejected
+PASS IPv6 configuration applied
+PASS Independent switch session
+PASS Trunk changes actual port
+PASS VLAN created and renamed
+PASS Routing mode changed
+PASS Actual ACL installed
+PASS Firewall blocks actual packet
+PASS Startup saved
+PASS Download includes security config
+PASS Firewall disabled
+PASS Restore reapplies security
+PASS Validated import
+PASS No external command execution
+PASS Return to Mission Control
+PASS Desktop width
+PASS Mobile width
+PASS No runtime exceptions []
+PASS No external HTTP requests
+TOTAL 38

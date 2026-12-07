@@ -1,0 +1,10 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {lfARQ,lfMedium,lfMux} from '../src/link-foundations.mjs';
+for(let mode of ['sw','gbn','sr'])test('ARQ recovery '+mode,()=>{let a=lfARQ({mode,force:2,count:12});assert.ok(a.complete);assert.deepEqual(a.received,Array.from({length:12},(_,i)=>i));assert.ok(a.retrans>=1);assert.ok(a.rows.some(r=>r.index>=8&&r.seq===r.index%8))});
+test('selective repeat saves retransmissions vs Go-Back-N',()=>assert.ok(lfARQ({mode:'sr'}).retrans<lfARQ({mode:'gbn'}).retrans));
+test('retry cap for persistent loss',()=>{let a=lfARQ({mode:'sr',loss:100,retry:3});assert.ok(a.failed);assert.equal(a.received.length,0)});
+test('lost acknowledgments and corruption',()=>{let a=lfARQ({mode:'sr',ackLoss:15,corrupt:10,seed:4,force:2,retry:12});assert.ok(a.complete);assert.ok(a.events.some(x=>x.kind==='ACK_LOSS'||x.kind==='CRC'))});
+test('window sequence bounds',()=>assert.throws(()=>lfARQ({mode:'sr',window:5,seqBits:3})));
+for(let mode of ['pure','slotted','1-persistent','non-persistent','p-persistent','csma-cd','csma-ca'])test('medium conservation and repeatability '+mode,()=>{let a=lfMedium({mode,load:30});assert.equal(a.arrivals,a.success+a.drops+a.remaining);assert.deepEqual(a,lfMedium({mode,load:30}));assert.ok(a.attempts.length>0)});
+test('same external arrivals across all medium models',()=>{let a=lfMedium({mode:'pure',load:30}),b=lfMedium({mode:'csma-cd',load:30});assert.equal(a.arrivals,b.arrivals)});
+test('slotted ALOHA alignment',()=>assert.ok(lfMedium({mode:'slotted',frameTicks:5}).attempts.every(x=>x.start%5===0)));
+for(let mode of ['tdm','statistical','fdm','wdm'])test('multiplex recovery '+mode,()=>{let c=[[1,0,1],[0,1],[1,1,0,1]];assert.deepEqual(lfMux(c,mode).recovered,c)});

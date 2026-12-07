@@ -1,0 +1,39 @@
+PASS Mission Control entry
+PASS Three interactive sensors
+PASS MQTT delivery
+PASS Threshold triggers actual actuator
+PASS Measured local latency
+PASS Subscriber payload delivered
+PASS Retained reading
+PASS Battery accounting
+PASS Actual capture navigation
+PASS Decoded MQTT capture
+PASS Retained message replay
+PASS QoS1 retry
+PASS QoS1 duplicate subscriber delivery
+PASS QoS2 once-only model under response loss
+PASS PUBCOMP stage
+PASS Second matching subscriber
+PASS Nonmatching wildcard filters
+PASS Single-level wildcard
+PASS Cloud command over network
+PASS Local action survives broker outage
+PASS Cloud action unavailable during outage
+PASS Depleted sensor cannot transmit
+PASS Recharge
+PASS Configurable low-power current
+PASS Factory environment
+PASS IPv6 CoAP confirmed retry
+PASS Actual IPv6 CoAP packet capture
+PASS Nonconfirmable no retry
+PASS City environment
+PASS Clickable device selection
+PASS Periodic sample burst
+PASS Water pump automation
+PASS Cloud CoAP command
+PASS Desktop width
+PASS Return to Mission Control
+PASS Mobile width
+PASS No runtime exceptions []
+PASS No external requests
+TOTAL 38

@@ -1,0 +1,30 @@
+PASS Mission Control entry
+PASS four interactive workloads
+PASS reactive VXLAN delivery
+PASS exact payload length
+PASS controller installed rule
+PASS packet-in trace
+PASS installed flow survives controller outage
+PASS table miss during outage denied
+PASS custom match action installed
+PASS priority drop rule enforced
+PASS rule removal restores flow
+PASS serialized VXLAN bytes visible
+PASS open shared packet analyzer
+PASS VNI decoded
+PASS cross-tenant traffic rejected
+PASS cross-subnet deny
+PASS virtual service chain delivers
+PASS NFV processing stage recorded
+PASS security group denied
+PASS workload relocated
+PASS local vSwitch delivery
+PASS IPv6 VXLAN delivery
+PASS physical switch rule installed
+PASS live ping blocked by flow
+PASS live drop captured
+PASS return to mission control
+PASS mobile width
+PASS no runtime exceptions []
+PASS no external requests
+TOTAL 29

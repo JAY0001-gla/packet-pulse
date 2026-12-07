@@ -1,0 +1,45 @@
+PASS new analyzer view
+PASS empty capture state
+PASS actual mixed traffic capture
+PASS two actual ping replies
+PASS live table matches capture
+PASS shared clock updated
+PASS IPv6 protocol filter
+PASS combined link filter
+PASS combined VLAN filter
+PASS reset filters
+PASS search empty
+PASS sort oldest first
+PASS select actual routed frame
+PASS linked inspector
+PASS select tag bytes
+PASS select byte
+PASS inspect individual bit
+PASS root filter
+PASS root scope consistent
+PASS receiver scan starts physical
+PASS step to link layer
+PASS step to network layer
+PASS actual routed header changes
+PASS sender starts network layer
+PASS sender encapsulation
+PASS automatic scan
+PASS conversation grouping
+PASS conversation drilldown
+PASS download PCAP global header
+PASS download CSV
+PASS download full capture JSON
+PASS capture pause independent of simulation
+PASS FCS error filter
+PASS invalid FCS inspector
+PASS clear capture
+PASS capture interface scope
+PASS return fabric
+PASS view switching preserves clock
+PASS view switching preserves capture
+PASS reset clears capture
+PASS reset restores scope
+PASS no browser exceptions []
+PASS no external HTTP requests
+PASS mobile width
+44 browser checks passed

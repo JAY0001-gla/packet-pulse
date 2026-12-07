@@ -1,0 +1,40 @@
+PASS application workspace opens
+PASS six application modes
+PASS live DNS or application request pending
+PASS HTTP complete
+PASS rendered delivered text
+PASS HTTP response code
+PASS paired actual TCP sessions
+PASS browser cache hit
+PASS cache avoids TCP
+PASS clear browser cache
+PASS TLS model success
+PASS TLS certificate trace
+PASS untrusted certificate
+PASS HTTP2 model completes
+PASS three multiplexed resources
+PASS HTTP3 model completes
+PASS three independent streams
+PASS IPv6 web
+PASS IPv6 displayed
+PASS HTTP not found
+PASS offline server response
+PASS DNS failure
+PASS NXDOMAIN details
+PASS file transfer complete
+PASS file size verified
+PASS downloaded bytes exact
+PASS mail delivered
+PASS mail content
+PASS message delivered
+PASS message bubble
+PASS video traffic completed
+PASS video datagrams consumed
+PASS voice profile under loss completes
+PASS actual voice loss
+PASS wire selection opens analyzer
+PASS analyzer root filter
+PASS mobile horizontal width
+PASS no browser runtime exceptions
+PASS no external HTTP requests
+39 browser checks passed

@@ -1,0 +1,19 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[1]; SHOTS=ROOT.parent/'packet-pulse-neon-shots'; SHOTS.mkdir(exist_ok=True)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':900}); errors=[];req=[];page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:req.append(r.url) if r.url.startswith(('http:','https:')) else None);page.set_content((ROOT/'standalone.html').read_text());page.wait_for_function('window.lab && lab.arRouting');n=0
+ def ck(v,name):
+  global n
+  assert v,name;n+=1;print('PASS',name,flush=True)
+ def click(s):page.locator(s).first.click(timeout=5000)
+ def val(s):return page.evaluate(s)
+ def sel(id,v):page.locator('#'+id).select_option(str(v))
+ def fill(id,v):page.locator('#'+id).fill(str(v))
+ def shot(name):page.evaluate('scrollTo(0,0)');page.screenshot(path=str(SHOTS/('integration-'+name+'.png')),animations='disabled')
+ # Test fixture: extend the real shared topology; UI actions below configure service roles and exercise traffic.
+ val('''()=>{lab.arInstallRouteDemo();lab.runAll();let v=lab.nodes.HT1.v;lab.arDeleteCable('RTLink5');lab.arAddDevice('CS','switch',0,750,250);lab.arAddDevice('SR','host',v,820,310);lab.arAddCable('CS1','RT3','CS',v);lab.arAddCable('CS2','HT1','CS',v);lab.arAddCable('CS3','SR','CS',v);lab.runAll()}''')
+ click('[data-view=services]');sel('svDnsServer','SR');ck(val('lab.serviceRoles.dns')=='SR','custom DNS resolver configured');sel('svDnsClient','A');click('#svResolve');click('#svFinish');ck(val('[...lab.services.values()].at(-1).status')=='resolved','custom DNS resolves real request');ck(val('[...lab.services.values()].at(-1).target')=='SR','correct resolver endpoint');shot('dns-custom');
+ click('[data-sv-mode=DHCP]');sel('svDhcpClient','HT1');sel('svDhcpServer','SR');fill('svPoolStart',130);fill('svPoolEnd',131);fill('svLease',30);click('#svDiscover');click('#svFinish');ck(val('[...lab.services.values()].at(-1).status')=='bound','custom DHCP lease bound');ck(val('lab.nodes.HT1.n')==130,'custom address assigned');ck(val('lab.serviceRoles.dhcp[lab.nodes.HT1.v]')=='SR','correct DHCP server');ck(page.locator('.sv-pool .leased').count()==1,'custom pool lease displayed');shot('dhcp-custom');click('#svRenew');click('#svFinish');ck(val('[...lab.services.values()].at(-1).status')=='bound','custom renewal');click('#svAdvance30');ck(val('!lab.leases.has("HT1")'),'custom lease expires');
+ click('[data-sv-mode=NTP]');sel('svNtpServer','SR');sel('svNtpClient','A');click('#svSync');click('#svFinish');ck(val('[...lab.services.values()].at(-1).status')=='synchronized','custom NTP sync');ck(val('[...lab.services.values()].at(-1).target')=='SR','correct NTP server');shot('ntp-custom');
+ val('()=>{lab.runAll();lab.arConfigureCable("RTLink3",{mtu:1280});lab.runAll()}');click('[data-view=architecture]');sel('arSrc','A');sel('arDst','HT1');sel('arFamily','6');click('.ar-mtu-details summary');fill('arMtuSize',1400);click('#arMtuProbe');click('#arDrain');ck(val('Object.values(lab.probes).at(-1).status')=='packet too big','IPv6 actual ICMP PTB');ck('1280' in page.locator('#arMtuCache').inner_text(),'path MTU report displayed');shot('mtu-report');click('#arMtuAnalyze');ck(page.locator('#analyzer').is_visible(),'ICMP error opens analyzer');ck(val('lab.capture.records.some(r=>r.decoded.icmp?.mtu===1280)'),'captured error reports MTU');shot('mtu-analyzer');click('[data-view=architecture]');sel('arSrc','A');sel('arDst','HT1');sel('arFamily','6');fill('arMtuSize',1200);click('#arMtuProbe');click('#arDrain');ck(val('Object.values(lab.probes).at(-1).status')=='reply','smaller request succeeds');ck(not errors,'no runtime errors '+str(errors));ck(not req,'no external requests');b.close();print('TOTAL',n)

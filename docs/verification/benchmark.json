@@ -1,0 +1,12 @@
+{
+  "devices": 48,
+  "links": 47,
+  "probes": 100,
+  "replies": 100,
+  "setupMs": 400,
+  "processingMs": 2437,
+  "framesRetained": 2000,
+  "eventsRetained": 2000,
+  "captureRetained": 2000,
+  "heapUsedMiB": 75.4
+}

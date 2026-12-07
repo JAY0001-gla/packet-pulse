@@ -1,0 +1,36 @@
+PASS Lab atlas available
+PASS Accessible dialog opened
+PASS 23 workspaces indexed
+PASS Protocol search matches infrastructure
+PASS Favorite persisted
+PASS Search opens live lab
+PASS Lab theme selected
+PASS Navigation aria-current
+PASS Keyboard shortcut opens atlas
+PASS Favorite filter
+PASS Escape closes dialog
+PASS Focus mode available
+PASS Focus layout applied
+PASS Side panel temporarily hidden
+PASS Full controls restored
+PASS Project dialog
+PASS Reduced motion enabled
+PASS Motion preference stored
+PASS Current topology saved
+PASS Actual topology mutated
+PASS Saved topology restored into shared engine
+PASS Restoration navigates to builder
+PASS Export valid JSON
+PASS Invalid import leaves network unchanged
+PASS Valid import succeeds
+PASS Keyboard-focusable topology nodes
+PASS Onboarding goes to guided learning
+PASS Real simulation still works
+PASS Forget local configuration
+PASS Fresh document restores motion preference
+PASS Fresh document restores favorite
+PASS Mobile page width
+PASS Mobile dialog width
+PASS No page errors []
+PASS No external requests
+TOTAL 35

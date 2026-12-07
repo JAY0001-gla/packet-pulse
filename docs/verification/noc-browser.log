@@ -1,0 +1,37 @@
+PASS Mission Control entry
+PASS Eight real topology devices
+PASS Actual ping success
+PASS Real TTL-limited traceroute
+PASS Trace reaches agent
+PASS DNS resolves
+PASS Six sampled probes
+PASS SLA measured success
+PASS Latency objective recomputes historical results
+PASS Selectable real device
+PASS Interface counters
+PASS Time-weighted link status
+PASS SNMP GET actual response
+PASS Actual SNMP capture
+PASS SNMP navigation to packet analyzer
+PASS Three scheduled IPv6 polls
+PASS Real trap delivery
+PASS Actual syslog message
+PASS Syslog decoder
+PASS Community mismatch
+PASS Automatic notifications
+PASS Actual cable fault detected
+PASS Cable down
+PASS Wrong hypothesis rejected
+PASS Repair requires verification
+PASS Cable repair verified
+PASS Ping does not misclassify DNS incident
+PASS DNS failure diagnosed by DNS probe
+PASS DNS recovery verified
+PASS Latency SLA breach detected
+PASS Latency recovered
+PASS Desktop width
+PASS Return to Mission Control
+PASS Mobile width
+PASS No runtime exceptions []
+PASS No external HTTP requests
+TOTAL 36

@@ -1,0 +1,43 @@
+PASS Mission launch
+PASS Six actions
+PASS Actual active journey
+PASS HTTPS journey delivered
+PASS Actual HTTP response
+PASS Cookie stored
+PASS Real synthetic telemetry received
+PASS Actual response rendered
+PASS Actual captured frames
+PASS Profile derived from received category
+PASS Cross-layer analyzer navigation
+PASS Journey restored
+PASS Navigation preserves profile
+PASS Blocked telemetry cannot update profile
+PASS No tracker TCP session
+PASS Privacy boundary visual
+PASS Clear synthetic profile
+PASS Minimized actual payload
+PASS New host default
+PASS New device joins
+PASS Created actual host
+PASS DHCP lease assigned
+PASS Connectivity verified
+PASS Exact upload received
+PASS Actual upload progress
+PASS Message delivered
+PASS Message UI
+PASS UDP media consumed
+PASS Actual data cells
+PASS IPv6 voice datagrams
+PASS DNS failure visible
+PASS Failed page has no tracking
+PASS Optional combined network context
+PASS Real NAT probe
+PASS Logical CDN fetch
+PASS Actual VXLAN companion
+PASS Live backbone profile
+PASS Mission shortcut
+PASS Desktop width
+PASS Mobile width
+PASS No runtime exceptions []
+PASS No external requests
+TOTAL 42
