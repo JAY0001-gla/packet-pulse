@@ -4,7 +4,7 @@
 
 Packet Pulse is a browser-based interactive computer networking laboratory by **Jay Sharma**. The Unified Neon Edition combines a shared, deterministic virtual networking engine with cinematic visual instruments and guided learning. It is designed for students, educators and curious network engineers. No backend, account, paid dependency or external API is required by the application.
 
-**[Launch Packet Pulse](https://packet-pulse-psi.vercel.app/)** · **[Jay Sharma — GitHub profile](https://github.com/JAY0001-gla)**
+**[Launch Packet Pulse](https://packet-pulse-psi.vercel.app/)** · **[Project overview](https://packet-pulse-psi.vercel.app/about.html)** · **[Jay Sharma — GitHub profile](https://github.com/JAY0001-gla)**
 
 ![Packet Pulse Mission Control](docs/screenshots/mission-control.png)
 
@@ -35,6 +35,8 @@ Open `http://localhost:8080`. The browser may treat localhost as a secure contex
 Import this repository using the Other framework preset. `vercel.json` supplies the build command (`npm run build`) and output directory (`dist`). No install step is needed. The optional `SITE_URL` build environment variable must be your actual bare HTTPS production origin, for canonical metadata, social image URLs, sitemap and robots.txt. If unset, Vercel's production domain environment variable is used when available. See [deployment instructions](docs/DEPLOYMENT.md).
 
 ## Verify and develop
+
+See the [changelog](CHANGELOG.md) and [security reporting guidance](SECURITY.md). `SHA256SUMS.txt` records the original v1.0 distribution archive, not subsequent repository changes.
 
 ```sh
 npm test
